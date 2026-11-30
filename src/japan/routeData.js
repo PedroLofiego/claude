@@ -125,7 +125,7 @@ export const ROUTE_DAYS = [
       { time: "13:20", kind: "perna", what: "Todai-ji, o Buda gigante (¥800 cada; aberto até as 17:00).", map: "Todai-ji" },
       { time: "14:30", kind: "perna", what: "Opcional: a alameda de lanternas de pedra do Kasuga Taisha (~20 min a pé). Saiam de lá às 15:10.", map: "Kasuga Taisha" },
       { time: "15:40", kind: "transp", what: "Chegar à estação Kintetsu-Nara (não é a JR Nara; ~30 min a pé do Kasuga).", map: "Kintetsu-Nara Station" },
-      { time: "15:55", kind: "transp", what: "🚃 Aoniyoshi, o trem roxo bonito: Kintetsu-Nara 15:55 → Kyoto 16:31. AINDA NÃO COMPRADO (¥2.980 os dois). Sem lugar, peguem um Kintetsu comum para Kyoto." },
+      { time: "15:55", kind: "transp", what: "🚃 Aoniyoshi, o trem roxo bonito: Kintetsu-Nara 15:55 → Kyoto 16:31. ✅ PAGO: carro 4, assentos 3C e 3D (virados para a janela). Passem o Suica na catraca (¥760 cada) e deixem o bilhete aberto no celular, com internet: print não vale." },
       { time: "17:00", kind: "livre", what: "Descanso no hotel." },
       { time: "19:00", kind: "comida", what: "⭐ Lista da Gio: Volta a Kyoto e jantar no Sushiro, a esteira de sushi de ¥300 — o Google Maps mostra a unidade mais perto do hotel. Peçam pela tela, em inglês.", map: "Sushiro Kyoto" },
     ],

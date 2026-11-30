@@ -221,7 +221,7 @@ export default function JapanApp() {
     L.push("💰 ORÇAMENTO (tudo para as 2 pessoas)");
     L.push(`  ✈️ Passagens: ${formatBRL(B.flights)}`);
     L.push(`  🏨 Hospedagens pagas (Tóquio, Kyoto, Narita): ${formatBRL(B.lodging)}`);
-    L.push(`  🚄 Trens-bala (smartEX): ${formatBRL(B.trains)}`);
+    L.push(`  🚄 Trens-bala + Aoniyoshi: ${formatBRL(B.trains)}`);
     L.push(`  🎟️ Ingressos pagos (Klook): ${formatBRL(B.tickets)}`);
     L.push(`  = Já pago: ${formatBRL(B.paid)}`);
     L.push(`  🍜 Hotel de Osaka, comida, gastos do dia e transporte local (estimado): ${formatBRL(B.fixed)}`);
@@ -549,7 +549,7 @@ function BudgetSummary({ B }) {
           <dd className="font-bold text-emerald-300 tabular-nums">{formatBRL(B.lodging)}</dd>
         </div>
         <div className="flex justify-between gap-3">
-          <dt className="text-slate-300">🚄 Trens-bala (smartEX)</dt>
+          <dt className="text-slate-300">🚄 Trens-bala + Aoniyoshi</dt>
           <dd className="font-bold text-emerald-300 tabular-nums">{formatBRL(B.trains)}</dd>
         </div>
         <div className="flex justify-between gap-3">
