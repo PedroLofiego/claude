@@ -38,7 +38,7 @@ export const AGENCY_PACKAGES = [
           { name: "Harajuku e Omotesando", status: "roteiro", where: "Sex 11/12, tarde" },
           { name: "Santuário Meiji", status: "roteiro", where: "Sex 11/12, tarde" },
           { name: "Cruzamento de Shibuya", status: "roteiro", where: "Sex 11/12, manhã" },
-          { name: "Tokyo Tower", status: "roteiro", where: "Sáb 12/12, noite" },
+          { name: "Tokyo Tower", status: "roteiro", where: "Sáb 12/12, foto do Zojo-ji (sem subir)" },
         ],
       },
       {
@@ -155,7 +155,7 @@ export const AGENCY_PACKAGES = [
         date: "19/11", title: "Hakone → Tóquio",
         items: [
           { name: "Lago Ashi e teleférico com vista do Fuji", status: "catalogo", actId: "t-hakone", note: "O circuito completo, com o Freepass que junta os 5 transportes num ticket só." },
-          { name: "Tokyo Tower", status: "roteiro", where: "Sáb 12/12, noite" },
+          { name: "Tokyo Tower", status: "roteiro", where: "Sáb 12/12, foto do Zojo-ji (sem subir)" },
         ],
       },
       {

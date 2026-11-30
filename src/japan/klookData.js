@@ -11,22 +11,6 @@ export const KLOOK_UPDATED = "03/11/2026";
 // status: "pago" (reserva confirmada) | "carrinho" | "alternativa" (no carrinho, mas briga com outro item) | "sem-venda" (venda ainda não abriu)
 export const KLOOK_ITEMS = [
   // ---------------- TÓQUIO ----------------
-  {
-    id: "shibuya-sky", city: "toquio", status: "sem-venda",
-    howTo: "Venda de dezembro ainda não abriu — comprar por volta de 11/11 (15:40 do dia 11/12).",
-    day: "Sex 11/12", dateISO: "2026-12-11", time: "15:40 (sugestão)", duration: "1h–1h30",
-    name: "Shibuya Sky — mirante a céu aberto",
-    pkg: "Ingresso com horário",
-    why: "Terraço no alto de Shibuya com vista do cruzamento e do Fuji em dia limpo. Os horários do pôr do sol esgotam.",
-    fits: "Fim da tarde do dia 11, depois de Harajuku e Omotesando. Venda de dezembro abre ~4 semanas antes: comprar por volta de 11/11.",
-    salesNote: "Só vende 2 semanas antes: a venda de 11/12 abre em 27/11 no Japão (a partir do meio-dia de 26/11 no Brasil). Precisa dos dados do passaporte dos dois na compra.",
-    priceBRL: 183, rating: "4.7", reviews: "47 mil avaliações",
-    place: "Shibuya Scramble Square", lat: 35.6584, lng: 139.7022,
-    img: "https://res.klook.com/image/upload/activities/yjob4pwe3quwy452qk5q.jpg",
-    url: "https://www.klook.com/pt-BR/activity/70672-shibuya-sky-tokyo/",
-    video: "Shibuya Sky sunset",
-    match: "ambos",
-  },
 
   // ---------------- KYOTO ----------------
   {
@@ -85,23 +69,6 @@ export const KLOOK_ITEMS = [
     url: "https://www.klook.com/pt-BR/activity/133891-samurai-ninja-museum-tokyo-with-samurai-and-ninja-experience/",
     video: "Samurai Ninja Museum Tokyo experience",
     match: "pedro",
-  },
-  {
-    id: "tokyo-tower", city: "toquio", status: "carrinho",
-    howTo: "Falta pagar no carrinho da Klook — depois de pagar, o voucher aparece aqui.",
-    day: "Sáb 12/12", dateISO: "2026-12-12", time: "16:00 (entrada livre no dia)", duration: "~1h",
-    name: "Tokyo Tower — mirante principal (150 m)",
-    pkg: "Ingresso válido o dia todo",
-    why: "A torre vermelha clássica, no meio da cidade. Barata e bonita no pôr do sol (≈16:30).",
-    fits: "Depois de Tsukiji e Ginza, no pôr do sol. Na sequência, Azabudai e Roppongi com mercado de Natal.",
-    priceBRL: 89, rating: "4.7", reviews: "10 mil avaliações",
-    place: "Shiba Park (Minato)", lat: 35.6586, lng: 139.7454,
-    otherTimes: "Entra a qualquer hora do dia escolhido (9:00–22:30)",
-    cancel: "Ver regras na Klook",
-    img: "https://res.klook.com/image/upload/activities/i83jf2inxlltoybq8yji.jpg",
-    url: "https://www.klook.com/pt-BR/activity/4911-tokyo-tower-main-observatory-ticket-tokyo/",
-    video: "Tokyo Tower main deck sunset",
-    match: "ambos",
   },
 
   // ---------------- KYOTO ----------------

@@ -222,7 +222,7 @@ function ExportCard() {
       <p className="mt-2 text-xs leading-relaxed text-slate-300">
         Abra no Safari do iPhone, toque no botão e depois em <b>Adicionar todos</b>. Entram de uma vez:
         os <b>6 voos</b> da KLM, <b>check-in e check-out dos 4 hotéis</b> (endereço, telefone, horários),
-        os <b>3 trens</b> entre cidades, <b>cada ingresso</b> no horário (com o que mostrar “na entrada”) e o <b>plano de cada dia</b> com a rota no Google Maps.
+        os <b>4 trens</b> entre cidades, <b>cada ingresso</b> no horário (com o que mostrar “na entrada”) e o <b>plano de cada dia</b> com a rota no Google Maps.
         Cada evento tem endereço e aviso antes.
       </p>
       <details className="mt-3 text-sm text-slate-300">

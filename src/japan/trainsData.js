@@ -264,6 +264,8 @@ export const TRAIN_PLAN = [
     day: 3, date: "Sex 11/12",
     rides: [
       { time: "09:20", from: "Bakurocho (ao lado do hotel)", to: "Harajuku", line: "JR Sobu até Akihabara + JR Yamanote", duration: "~35 min", yen: 270, pay: "suica" },
+      { time: "15:40", from: "Shibuya", to: "Ebisu", line: "JR Yamanote (1 parada)", duration: "~3 min", yen: 150, pay: "suica" },
+      { time: "17:45", from: "Ebisu", to: "Shibuya", line: "JR Yamanote (1 parada)", duration: "~3 min", yen: 150, pay: "suica" },
       { time: "20:30", from: "Shibuya", to: "Hotel", line: "Metrô Hanzomon até Mitsukoshimae + 10 min a pé (ou o caminho que o Google mostrar)", duration: "~30 min", yen: 210, pay: "suica" },
     ],
   },
@@ -271,6 +273,7 @@ export const TRAIN_PLAN = [
     day: 4, date: "Sáb 12/12",
     rides: [
       { time: "08:00", from: "Higashi-Nihombashi", to: "Tsukiji", line: "Metrô Toei Asakusa até Higashi-Ginza", duration: "~15 min", yen: 180, pay: "suica" },
+      { time: "16:55", from: "Shimbashi", to: "Daimon", line: "Metrô Toei Asakusa (1 parada)", duration: "~2 min", yen: 180, pay: "suica" },
       { time: "20:30", from: "Kamiyacho (Azabudai Hills)", to: "Hotel", line: "Metrô Hibiya até Kodenmacho + 5 min a pé", duration: "~25 min", yen: 210, pay: "suica" },
     ],
   },

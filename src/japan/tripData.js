@@ -361,13 +361,13 @@ export const EXTRAS = [
   {
     id: "x-shibuya-sky", city: "toquio", name: "Shibuya Sky (observatório)",
     category: "Vista", duration: "1–1,5h", match: "ambos", level: "alto",
-    note: "Encaixa fácil no fim da tarde em Shibuya.",
+    note: "Saiu do roteiro em 30/11: caro e com o pôr do sol esgotado. No lugar, mirante grátis de Ebisu (11/12).",
     lat: 35.6580, lng: 139.7016,
   },
   {
     id: "x-tokyo-tower", city: "toquio", name: "Tokyo Tower ou Mori Tower (Roppongi)",
     category: "Vista", duration: "1–1,5h", match: "ambos", level: "alto",
-    note: "Alternativa ao Skytree, mais central.",
+    note: "Saiu do roteiro em 30/11: no lugar, mirante grátis de Shiodome (12/12) e foto da torre no Zojo-ji.",
     lat: 35.6586, lng: 139.7454,
   },
   {
@@ -552,8 +552,8 @@ export const BUDGET_LINES = [
 
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
-  { id: "c-klook-resto2", label: "Pagar o que ficou no carrinho da Klook: Museu Samurai (10/12), Tokyo Tower (12/12) e aula de matcha (20/12, agora às 18:00)" },
-  { id: "c-shibuya-sky", label: "Qui 26/11, a partir do meio-dia no Brasil (27/11 no Japão): comprar Shibuya Sky para sex 11/12, entrada 15:40, 2 adultos (¥3.400 cada depois das 15h). Só vende 2 semanas antes e o pôr do sol esgota rápido. Exige passaporte na compra e na entrada" },
+  { id: "c-klook-resto2", label: "Pagar o que ficou no carrinho da Klook: Museu Samurai (10/12) e aula de matcha (20/12, agora às 18:00)" },
+  { id: "c-tirar-tower", label: "Tirar a Tokyo Tower do carrinho da Klook (trocada por mirantes grátis: Ebisu em 11/12 e Shiodome em 12/12)" },
   { id: "c-kobe-ropeway", label: "Comprar teleférico de Kobe para 18/12 (a venda de dezembro abre no fim de novembro)" },
   { id: "c-qr", label: "Antes de cada trem-bala: entrar no smartEX pelo celular (My Trips) e deixar os 2 QR Tickets abertos. Leve o celular carregado — o QR é o bilhete" },
   { id: "c-privace", label: "Reservar o assento PRiVACE da Hankyu Kyoto → Osaka (17/12) — abre 14 dias antes, em 03/12" },
