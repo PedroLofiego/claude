@@ -111,10 +111,10 @@ export const ACTIVITIES = [
     lat: 35.6595, lng: 139.7005,
     what: "O cruzamento mais famoso do mundo, com até 3.000 pessoas por sinal verde. A estátua do cachorro Hachiko fica ao lado.",
     says: {
-      good: ["Atravessar é de graça e vira memória", "Vista de cima grátis: Starbucks do Tsutaya ou passarela do Magnet"],
+      good: ["Atravessar é de graça e vira memória", "Vista de cima grátis: Starbucks do Tsutaya"],
       bad: ["A fila do Starbucks para a janela é longa", "Hachiko é bem menor do que as fotos sugerem"],
     },
-    tickets: { where: "Não precisa", when: "—", sellsOut: "Não", tip: "A passarela do Mag's Park (Magnet by Shibuya109, ¥600) é o melhor ângulo pago." },
+    tickets: { where: "Não precisa", when: "—", sellsOut: "Não", tip: "O mirante do Magnet by Shibuya109 é o melhor ângulo pago (¥1.800 com bebida, sem dinheiro vivo)." },
     bestTime: "Fim de tarde, quando os letreiros acendem e ainda há movimento de gente saindo do trabalho.",
     december: "Escurece 16h30, então a cena com neon acontece mais cedo — dá para ver de dia e de noite no mesmo passeio.",
     swapFor: "Já está no roteiro proposto.",

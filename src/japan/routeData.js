@@ -9,7 +9,7 @@
  * (hotel), usados no botão "Rota do dia no Google Maps".
  */
 
-export const ROUTE_UPDATED = "13/11/2026";
+export const ROUTE_UPDATED = "30/11/2026";
 
 export const ROUTE_KINDS = {
   klook: { label: "Ingresso", cls: "bg-emerald-500/20 text-emerald-100" },
@@ -110,10 +110,23 @@ export const ROUTE_DAYS = [
     ],
   },
   {
-    n: 7, date: "Ter 15/12", city: "kyoto", title: "Dia de bate-volta", pace: "livre",
+    n: 7, date: "Ter 15/12", city: "kyoto", title: "Bate-volta: Uji (chá) + Nara (cervos)", pace: "cheio",
+    from: "HOTEL MYSTAYS Kyoto Shijo", end: "HOTEL MYSTAYS Kyoto Shijo",
     sleep: "MYSTAYS Kyoto Shijo",
+    tip: "A tarde em Nara é corrida por causa do trem das 15:55. Se estiver apertado, pulem o Kasuga Taisha. Os biscoitos dos cervos (¥200) se compram só no parque; os cervos avançam, então guardem mapas e papéis.",
     slots: [
-      { time: "Dia todo", kind: "livre", what: "Bate-volta escolhido na aba “Bate-volta de Kyoto”. Sugestão: Himeji (castelo, desejo da Gio) ou Uji + Nara (chá do Pedro + templos da Gio, na mesma linha de trem)." },
+      { time: "08:10", kind: "transp", what: "Ônibus ou táxi até a Estação de Kyoto (~20 min)." },
+      { time: "08:44", kind: "transp", what: "Trem JR linha Nara, plataforma 10: Kyoto 8:44 → Uji 9:02 (¥240, Suica). Se perderem, o seguinte sai 8:55." },
+      { time: "09:15", kind: "perna", what: "Templo Byodo-in, o da moeda de 10 ienes (10 min a pé; jardim e museu ~¥700 cada).", map: "Byodo-in Uji" },
+      { time: "10:15", kind: "comida", what: "🍵 Rua do matcha (Omotesando de Uji) e a ponte do rio: sorvete ou doce de matcha e chá para levar de presente.", map: "Byodoin Omotesando Uji" },
+      { time: "11:22", kind: "transp", what: "Trem JR Miyakoji Rapid: Uji 11:22 → Nara 11:51 (¥510, Suica). Evitem o das 11:26, que é mais lento." },
+      { time: "12:00", kind: "comida", what: "Almoço rápido na rua Sanjo-dori, no caminho do parque.", map: "Sanjo-dori Nara" },
+      { time: "12:50", kind: "perna", what: "Parque de Nara: os cervos soltos.", map: "Nara Park" },
+      { time: "13:20", kind: "perna", what: "Todai-ji, o Buda gigante (¥800 cada; aberto até as 17:00).", map: "Todai-ji" },
+      { time: "14:30", kind: "perna", what: "Opcional: a alameda de lanternas de pedra do Kasuga Taisha (~20 min a pé). Saiam de lá às 15:10.", map: "Kasuga Taisha" },
+      { time: "15:40", kind: "transp", what: "Chegar à estação Kintetsu-Nara (não é a JR Nara; ~30 min a pé do Kasuga).", map: "Kintetsu-Nara Station" },
+      { time: "15:55", kind: "transp", what: "🚃 Aoniyoshi, o trem roxo bonito: Kintetsu-Nara 15:55 → Kyoto 16:31. AINDA NÃO COMPRADO (¥2.980 os dois). Sem lugar, peguem um Kintetsu comum para Kyoto." },
+      { time: "17:00", kind: "livre", what: "Descanso no hotel." },
       { time: "19:00", kind: "comida", what: "⭐ Lista da Gio: Volta a Kyoto e jantar no Sushiro, a esteira de sushi de ¥300 — o Google Maps mostra a unidade mais perto do hotel. Peçam pela tela, em inglês.", map: "Sushiro Kyoto" },
     ],
   },
@@ -182,7 +195,7 @@ export const ROUTE_DAYS = [
       { time: "10:00", kind: "comida", what: "⭐ Lista da Gio: Onigiri Gorichan, café da manhã — a loja principal fica em Nakazakicho, 1 min do metrô (não no Kuromon). Abre cedo e costuma ter fila.", map: "Onigiri Gorichan Nakazaki" },
       { time: "10:45", kind: "perna", what: "Nakazakicho: casinhas antigas com cafés e brechós, a 10 min a pé de Umeda.", map: "Nakazakicho" },
       { time: "12:00", kind: "comida", what: "Almoço em Umeda (andares de restaurante das lojas de departamento)." },
-      { time: "13:00", kind: "perna", what: "🛍️ Eletrônicos na Yodobashi Umeda, uma das maiores lojas do Japão, ao lado da estação: câmeras, fones, relógios, gadgets. Tax-free no balcão do térreo com passaporte. Comparem com a Bic Camera (cupom do Klook) se o preço da Yodobashi não agradar.", map: "Yodobashi Umeda" },
+      { time: "13:00", kind: "perna", what: "🛍️ Eletrônicos na Yodobashi Umeda, uma das maiores lojas do Japão, ao lado da estação: câmeras, fones, relógios, gadgets. Tax-free com passaporte (perguntem no caixa onde é o balcão). Comparem com a Bic Camera (cupom do Klook) se o preço da Yodobashi não agradar.", map: "Yodobashi Umeda" },
       { time: "14:45", kind: "perna", what: "🎁 Presentes de comida no depachika (subsolo) da Hankyu Umeda: doces, chá e biscoitos em caixa embrulhada. Na base do Umeda Sky tem o mercado de Natal alemão (grátis, sem subir no mirante).", map: "Hankyu Umeda Main Store" },
       { time: "15:45", kind: "transp", what: "Metrô Midosuji até Honmachi (2 paradas): deixar as sacolas no hotel." },
       { time: "16:15", kind: "perna", what: "🎁 Presentes baratos e em quantidade: Shinsaibashi-suji, Daiso e o Don Quijote de Dotonbori (o da roda-gigante; usem o cupom do Klook) — KitKat de sabores japoneses, doces, cosméticos, máscaras faciais. Conferir no voucher o endereço da aula de matcha.", map: "Don Quijote Dotonbori" },
@@ -230,7 +243,7 @@ export const KYOTO_TRIPS = [
     id: "uji-nara", name: "Uji + Nara", emoji: "🍵", size: "dia", match: "ambos", top: true,
     tagline: "Chá de manhã, templos e cervos à tarde",
     why: "Junta o desejo de chá e Uji do Pedro com os templos da Gio. As duas cidades ficam na mesma linha de trem (JR Nara), então o dia é simples.",
-    how: "JR Nara: Kyoto → Uji (~20 min), depois Uji → Nara (~40 min) e volta a Kyoto (~45 min). ~¥1.500 no total por pessoa.",
+    how: "JR Nara: Kyoto → Uji (~20 min), depois Uji → Nara (~40 min) e volta a Kyoto (~45 min). ~¥1.500 no total por pessoa, ou ~¥2.250 voltando de Nara no Aoniyoshi. ✅ ESCOLHIDO para 15/12.",
     doWhat: ["Uji: templo Byodo-in (o da moeda de 10 ienes) e a rua do matcha", "Nara: cervos soltos, o Buda gigante do Todai-ji e as lanternas do Kasuga Taisha"],
     cost: "Transporte ~¥1.500 + entradas ~¥1.500 por pessoa",
     tip: "Comprem os biscoitos para os cervos (¥200) só no parque, porque eles avançam. O Nintendo Museum, em Uji, vende ingresso só por sorteio no site oficial; para dezembro provavelmente já encerrou.",
@@ -243,7 +256,7 @@ export const KYOTO_TRIPS = [
     how: "Hankyu de Omiya até Arashiyama (~20 min, com baldeação rápida em Katsura). ~¥240 cada trecho.",
     doWhat: ["Bambuzal (cedo, antes das 9:00)", "Templo Tenryu-ji e o jardim", "Ponte Togetsukyo", "Parque dos macacos (subida de ~20 min)", "Trem romântico Sagano (para em dez/29)"],
     cost: "Transporte ~¥500 + entradas ~¥1.500 por pessoa (trem Sagano ~¥880)",
-    tip: "Em meados de dezembro costuma acontecer o Hanatouro, quando ruas e bambuzal ficam iluminados à noite. Conferir as datas de 2026.",
+    tip: "Não contem com a iluminação noturna (Hanatouro): as fontes divergem e algumas dizem que o evento acabou.",
     lat: 35.0094, lng: 135.6668,
   },
   {

@@ -336,12 +336,10 @@ export function KyotoTrips() {
     <div className="space-y-4">
       <section className="card p-4 text-sm leading-relaxed text-slate-300">
         <p>
-          Como os passeios pagos de Kyoto saíram, o <b className="text-white">dia 15/12 (terça) ficou livre</b> para um bate-volta.
-          Todos saem do hotel (MYSTAYS Shijo, perto da estação Omiya) e voltam no mesmo dia, sem trocar de hotel.
+          <b className="text-emerald-300">Escolhido para 15/12 (terça): Uji + Nara.</b> O passo a passo, com os horários dos trens, está na rota do dia 7.
         </p>
         <p className="mt-2 text-slate-300">
-          <b className="text-emerald-300">Mais indicados:</b> Himeji, pelo castelo que a Gio queria, ou Uji + Nara, que junta o chá do Pedro
-          com os templos da Gio. Os de meio período cabem também na tarde do dia 14 ou do dia 16.
+          As outras opções ficam aqui como plano B. Todas saem do hotel (MYSTAYS Shijo, perto da estação Omiya) e voltam no mesmo dia.
         </p>
       </section>
       <div className="grid gap-3 sm:grid-cols-2">

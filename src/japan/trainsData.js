@@ -103,7 +103,7 @@ export const TRAIN_LEGS = [
         yen: 2270,
         unavailable: "Não roda às quintas — então também não serve no dia 17.",
         when: "Reserva obrigatória no site da Kintetsu, a partir de 1 mês antes, às 10:30.",
-        why: "Dá para andar nele no bate-volta do dia 15 (terça): Kyoto → Nara (~35 min, ~¥1.490).",
+        why: "Vocês andam nele no bate-volta do dia 15 (terça): Nara 15:55 → Kyoto 16:31, ¥1.490 por pessoa (falta comprar).",
         links: [{ label: "Aoniyoshi (Kintetsu)", url: "https://www.kintetsu.co.jp/foreign/english/aoniyoshi/" }],
       },
     ],
@@ -204,7 +204,7 @@ export const TRAIN_TICKETS = [
   {
     id: "ky-os", day: "Qui 17/12", time: "~10:00 → 10:45", status: "suica",
     name: "🚃 Hankyu Kyoto → Osaka-Umeda (trem comum, não é trem-bala)",
-    detail: "Não tem bilhete para comprar: a passagem (¥410) é paga passando o Suica na catraca. Mais rápido que o trem-bala para o hotel de vocês e sai a 1 parada do hotel de Kyoto.",
+    detail: "Não tem bilhete para comprar: a passagem (¥410) é paga passando o Suica na catraca. É o mais barato e sai a 1 parada do hotel de Kyoto.",
     how: "Opcional: assento reservado PRiVACE (vagão 4, ¥500 por pessoa) — a reserva só abre em 03/12, no site da Hankyu como Guest. Sem PRiVACE, é só sentar em qualquer vagão.",
     map: "Hankyu Karasuma Station",
   },
@@ -282,8 +282,12 @@ export const TRAIN_PLAN = [
   {
     day: 7, date: "Ter 15/12",
     rides: [
-      { time: "Dia", from: "Kyoto", to: "Uji + Nara (ou Himeji)", line: "JR Nara (Uji e Nara) — ou JR Special Rapid até Himeji", duration: "~20–90 min por trecho", yen: 1500, pay: "suica",
-        note: "Para ir a Nara no trem bonito Aoniyoshi (Kintetsu, saindo de Kyoto): reserva no site da Kintetsu, já aberta (1 mês antes). Himeji sai ~¥4.600 ida e volta.", link: "https://www.kintetsu.co.jp/foreign/english/aoniyoshi/" },
+      { time: "08:10", from: "Shijo-Omiya", to: "Estação de Kyoto", line: "Ônibus 206 ou 26, ou táxi", duration: "~20 min", yen: 230, pay: "suica" },
+      { time: "08:44", from: "Kyoto", to: "Uji", line: "JR linha Nara (Section Rapid, plataforma 10)", duration: "18 min", yen: 240, pay: "suica" },
+      { time: "11:22", from: "Uji", to: "Nara", line: "JR Miyakoji Rapid", duration: "29 min", yen: 510, pay: "suica" },
+      { time: "15:55", from: "Kintetsu-Nara", to: "Kyoto", line: "🚃 Aoniyoshi (Kintetsu) · assento duplo Twin", duration: "36 min", yen: 1490, pay: "reservar",
+        note: "¥730 do assento (compra no site) + ¥760 no Suica, por pessoa. Ainda não comprado. Estação Kintetsu-Nara, não a JR.", link: "https://www.ticket.kintetsu.co.jp/vs/en/T/TZZ/TZZ10.do?op=tDisplayVisitorMenu" },
+      { time: "16:40", from: "Estação de Kyoto", to: "Hotel (Shijo-Omiya)", line: "Ônibus 206 ou 26, ou táxi", duration: "~20 min", yen: 230, pay: "suica" },
     ],
   },
   {

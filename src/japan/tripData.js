@@ -226,7 +226,7 @@ export const CONFLICTS = [
   },
   {
     conflict: "Nenhum dos dois marcou Nara nem Universal Studios",
-    resolution: "Universal entrou depois, a pedido do Pedro (19/12). Nara virou opção de bate-volta saindo de Kyoto",
+    resolution: "Universal entrou depois, a pedido do Pedro (19/12). Nara entrou com Uji no bate-volta de 15/12",
     status: "resolvido",
   },
 ];
@@ -504,9 +504,8 @@ export const EXTRAS = [
 
 // ===== 9. PENDÊNCIAS =====
 export const OPEN_DECISIONS = [
-  { id: "d-batevolta", label: "Bate-volta de Kyoto (15/12)", detail: "O dia está livre na rota. Opções na aba Roteiro → Bate-volta de Kyoto; as mais indicadas são Himeji (castelo, desejo da Gio) e Uji + Nara.", severity: "alta" },
+  { id: "d-himeji", label: "Himeji (desejo da Gio)", detail: "O dia 15/12 ficou com Uji + Nara. Himeji só cabe na manhã de 18/12, antes das luzes de Kobe, tirando o teleférico e Kitano.", severity: "alta" },
   { id: "d-tiktok", label: "Restaurantes virais do TikTok (pedido da Gio)", detail: "Não travar agora: pesquisar perto da data, porque esse tipo de lista muda mês a mês.", severity: "baixa" },
-  { id: "d-uji", label: "Uji (pedido do Pedro)", detail: "A cerimônia do chá saiu; Uji continua como opção de bate-volta, junto com Nara, no dia 15. A aula de matcha em Osaka (20/12) já cobre o chá.", severity: "baixa" },
 ];
 
 // ===== 10. ITENS PRÁTICOS =====
@@ -539,12 +538,12 @@ export const BUDGET_LINES = [
   { id: "b-voos", label: "Passagens aéreas (2 pessoas, ida e volta)", brl: 19358, group: "aereo", status: "pago" },
   { id: "b-tokyo", label: "Comfort Hotel Tóquio (5 noites, 2 pessoas)", brl: 2579, group: "hospedagem", status: "pago" },
   { id: "b-kyoto", label: "MYSTAYS Kyoto Shijo (3 noites, 2 pessoas)", brl: 653, group: "hospedagem", status: "pago" },
-  { id: "b-osaka", label: "Travelodge Honmachi Osaka (4 noites, 2 pessoas)", brl: 1118, sub: "¥33.150 — reservado; a Booking cobra no cartão automaticamente antes da estadia (cancelamento grátis até 14/12). + taxa de hospedagem paga no hotel", group: "hospedagem", status: "estimado" },
+  { id: "b-osaka", label: "Travelodge Honmachi Osaka (4 noites, 2 pessoas)", brl: 1118, sub: "¥33.150 — reservado; a Booking cobra no cartão automaticamente antes da estadia (cancelamento grátis até 14/12). Taxa de hospedagem de Osaka: provavelmente isenta (diária por pessoa abaixo de ¥5.000)", group: "hospedagem", status: "estimado" },
   { id: "b-narita", label: "Cápsula 9h Narita (1 noite, 2 pessoas)", brl: 427, sub: "¥12.728, pré-pago", group: "hospedagem", status: "pago" },
   { id: "b-ingressos-pagos", label: "Ingressos pagos na Klook (11 reservas, 2 pessoas)", brl: TICKETS_PAID_BRL, sub: `US$ ${usd(TICKETS_PAID_USD)} · cotação ~R$ ${KLOOK_USD_BRL.toLocaleString("pt-BR")} + IOF 3,5% — o valor exato vem na fatura do cartão`, group: "passeios", status: "pago" },
   { id: "b-ingressos-faltam", label: `Ingressos que faltam (${TICKETS_OPEN.length}: ${TICKETS_OPEN.map((i) => i.name.split(" — ")[0]).join(", ")})`, brl: TICKETS_OPEN_BRL, sub: "Estimado pelo preço da Klook — uns no carrinho, outros esperando a venda abrir", group: "passeios", status: "aberto" },
   { id: "b-trens", label: "Trens-bala Tóquio → Kyoto e Shin-Osaka → Tóquio (smartEX)", brl: 1894, sub: "Pago em 16/11: ¥27.540 + ¥28.640 = ¥56.180 os dois (com IOF de 3,5%)", group: "transporte", status: "pago" },
-  { id: "b-trens-resto", label: "Hankyu Kyoto → Osaka (PRiVACE) + ônibus Tóquio → Narita", brl: 79, sub: "¥910 + ¥1.500 ≈ ¥2.410 por pessoa", perPerson: true, group: "transporte", status: "estimado" },
+  { id: "b-trens-resto", label: "Aoniyoshi Nara → Kyoto + Hankyu Kyoto → Osaka (PRiVACE) + ônibus Tóquio → Narita", brl: 128, sub: "¥1.490 + ¥910 + ¥1.500 = ¥3.900 por pessoa", perPerson: true, group: "transporte", status: "estimado" },
   { id: "b-local", label: "Metrô, trens locais e ônibus no Suica (14 dias)", brl: LOCAL_BRL, sub: `≈ ¥${LOCAL_YEN.toLocaleString("pt-BR")} por pessoa pelo plano de trens, dia a dia, + 20% de folga (inclui Narita → hotel, Kobe, Universal e o bate-volta)`, perPerson: true, group: "transporte", status: "estimado" },
   { id: "b-malas", label: "Envio das malas grandes entre hotéis (takkyubin)", brl: 330, sub: "~¥2.500 por mala × 2 malas × 2 envios (Tóquio → Kyoto e Kyoto → Osaka)", group: "transporte", status: "estimado" },
   { id: "b-diario", label: "Alimentação e gastos diários", brl: 3900, sub: "R$ 300 por pessoa por dia × 13 dias", perPerson: true, group: "diario", status: "estimado" },
@@ -557,7 +556,7 @@ export const CHECKLIST = [
   { id: "c-kobe-ropeway", label: "Comprar teleférico de Kobe para 18/12 (a venda de dezembro abre no fim de novembro)" },
   { id: "c-qr", label: "Antes de cada trem-bala: entrar no smartEX pelo celular (My Trips) e deixar os 2 QR Tickets abertos. Leve o celular carregado — o QR é o bilhete" },
   { id: "c-privace", label: "Reservar o assento PRiVACE da Hankyu Kyoto → Osaka (17/12) — abre 14 dias antes, em 03/12" },
-  { id: "c-batevolta", label: "Escolher o bate-volta de Kyoto do dia 15/12" },
+  { id: "c-aoniyoshi", label: "Comprar os 2 lugares do Aoniyoshi Nara 15:55 → Kyoto 16:31 (15/12) no site da Kintetsu: ¥1.460 os dois + ¥760 por pessoa no Suica" },
   { id: "c-esim", label: "Configurar eSIM ou reservar Wi-Fi portátil" },
   { id: "c-seguro", label: "Contratar seguro viagem" },
   { id: "c-suica", label: "Suica: o Pedro já tem; a Gio precisa do dela (no iPhone, na Carteira, ou Welcome Suica no aeroporto). Deixar ~¥3.000 de saldo em cada" },
