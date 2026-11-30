@@ -15,7 +15,7 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-1@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
@@ -37,7 +37,7 @@ DESCRIPTION:11:45 — Pouso em Narita. Trem Access Express direto até Hig
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-2@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -67,7 +67,7 @@ DESCRIPTION:09:30 — Templo Senso-ji e a rua Nakamise cedo\, antes da mul
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-samurai-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261210T133000
 DTEND;TZID=Asia/Tokyo:20261210T143000
@@ -88,7 +88,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-3@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
@@ -123,7 +123,7 @@ DESCRIPTION:10:00 — Santuário Meiji Jingu — floresta no meio da cidad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-4@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -162,7 +162,7 @@ DESCRIPTION:08:30 — Café da manhã no Mercado de Tsukiji por conta pró
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-5@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -188,7 +188,7 @@ DESCRIPTION:Manhã — Manhã devagar (a Gio rende mais à tarde). Deixar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-yomiuriland@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261213T170000
 DTEND;TZID=Asia/Tokyo:20261213T200000
@@ -199,10 +199,12 @@ GEO:35.6257;139.5175
 URL:https://www.klook.com/pt-BR/activity/20251-yomiuriland-admission-ticke
  t-tokyo/
 DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: Passe “After Pass”: s
- ó entra depois das 15:00. QR do voucher na catraca da entrada principal 
- (depois do teleférico da estação Keio-Yomiuri-Land).\n\nMapa: https://
- www.google.com/maps/search/?api=1&query=Yomiuriland\nKlook: https://www.k
- look.com/pt-BR/activity/20251-yomiuriland-admission-ticket-tokyo/
+ ó entra depois das 15:00\, com passaporte não japonês. ⚠️ O ingres
+ so diz que não entra quem tem tatuagem: confirmar a regra com o parque a
+ ntes. QR do voucher na catraca da entrada principal (depois do teleféric
+ o da estação Keio-Yomiuri-Land).\n\nMapa: https://www.google.com/maps/s
+ earch/?api=1&query=Yomiuriland\nKlook: https://www.klook.com/pt-BR/activi
+ ty/20251-yomiuriland-admission-ticket-tokyo/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Yomiuriland — parque + iluminação de Natal (Jewelluminatio
@@ -211,7 +213,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-6@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -235,7 +237,7 @@ DESCRIPTION:10:12 — ✅ Trem-bala NOZOMI 23 Tóquio 10:12 → Kyoto 12:2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-7@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -271,7 +273,7 @@ DESCRIPTION:08:10 — Ônibus ou táxi até a Estação de Kyoto (~20 min)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-8@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -297,7 +299,7 @@ DESCRIPTION:07:00 — Fushimi Inari vazio. Pedro sobe a montanha inteira (
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-teamlab-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261216T110000
 DTEND;TZID=Asia/Tokyo:20261216T123000
@@ -317,7 +319,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-9@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -339,7 +341,7 @@ DESCRIPTION:10:00 — Linha Hankyu: de Omiya 1 parada até Karasuma\, e l
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-osaka-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T180000
 DTEND;TZID=Asia/Tokyo:20261217T190000
@@ -359,7 +361,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-10@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -382,7 +384,7 @@ DESCRIPTION:09:30 — JR de Osaka até Sannomiya (~25 min) e metrô até S
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-kobe-ropeway@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T103000
 DTEND;TZID=Asia/Tokyo:20261218T123000
@@ -403,7 +405,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-kobe-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T173000
 DTEND;TZID=Asia/Tokyo:20261218T190000
@@ -423,7 +425,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-11@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -444,7 +446,7 @@ DESCRIPTION:07:45 — Metrô Chuo até Bentencho e linha JR Yumesaki até
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-usj@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261219T083000
 DTEND;TZID=Asia/Tokyo:20261219T183000
@@ -453,15 +455,16 @@ LOCATION:Universal Studios Japan
 GEO:34.6654;135.4323
 URL:https://www.klook.com/pt-BR/activity/3407-universal-studios-japan-expr
  ess-pass-osaka/
-DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: Na catraca do parque: QR 
- do Studio Pass (um por pessoa\, no mesmo PDF). Nos brinquedos: QR do Expr
- ess Pass de cada um (pessoa 1 e pessoa 2). Mario Kart e Donkey Kong têm 
- horário impresso no Express — cheguem no horário. Harry Potter e JAWS
- : uma vez\, a qualquer hora.\n\nO Studio Pass avisa que foto ou print de 
- tela não vale: levem o PDF impresso ou o arquivo original no celular.\n\
- nMapa: https://www.google.com/maps/search/?api=1&query=Universal%20Studio
- s%20Japan\nKlook: https://www.klook.com/pt-BR/activity/3407-universal-stu
- dios-japan-express-pass-osaka/
+DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: ⚠️ Levem o Studio Pas
+ s IMPRESSO (um por pessoa): o ingresso pede impressão e não aceita foto
+  nem print. Levem o passaporte. Nos brinquedos: QR do Express Pass de cad
+ a um (pessoa 1 e pessoa 2). Mario Kart e Donkey Kong têm horário impres
+ so no Express — cheguem no horário. Harry Potter e JAWS: uma vez\, a q
+ ualquer hora.\n\nO Studio Pass avisa que foto ou print de tela não vale:
+  levem o PDF impresso ou o arquivo original no celular.\n\nMapa: https://
+ www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan\nKloo
+ k: https://www.klook.com/pt-BR/activity/3407-universal-studios-japan-expr
+ ess-pass-osaka/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Universal Studios Japan + Express Pass 4 (Minecart & JAWS)
@@ -469,7 +472,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-12@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -510,7 +513,7 @@ DESCRIPTION:10:00 — ⭐ Lista da Gio: Onigiri Gorichan\, café da manhã
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-matcha-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261220T180000
 DTEND;TZID=Asia/Tokyo:20261220T190000
@@ -531,7 +534,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dotonbori-boat@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261220T193000
 DTEND;TZID=Asia/Tokyo:20261220T195000
@@ -553,7 +556,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-13@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -576,7 +579,7 @@ DESCRIPTION:09:00 — Check-out e deixar a mala no hotel.\n09:30 — Miran
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-harukas@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T103000
@@ -585,11 +588,11 @@ LOCATION:Abeno Harukas 300
 GEO:34.6459;135.5135
 URL:https://www.klook.com/pt-BR/activity/2424-harukas-300-observatory-tick
  et-osaka/
-DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: E-ticket com QR: a bilhet
- eria/entrada do Harukas 300 fica no 16º andar do Abeno Harukas (elevador
-  direto do térreo). Vale qualquer horário do dia.\n\nMapa: https://www.
- google.com/maps/search/?api=1&query=Abeno%20Harukas%20300\nKlook: https:/
- /www.klook.com/pt-BR/activity/2424-harukas-300-observatory-ticket-osaka/
+DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: Balcão de informações 
+ no 16º andar do Abeno Harukas. Mostrem o e-ticket original: print de tel
+ a não vale. Vale qualquer horário do dia.\n\nMapa: https://www.google.c
+ om/maps/search/?api=1&query=Abeno%20Harukas%20300\nKlook: https://www.klo
+ ok.com/pt-BR/activity/2424-harukas-300-observatory-ticket-osaka/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Mirante Harukas 300 — o mais alto de Osaka
@@ -597,7 +600,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-tsutenkaku@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T110000
 DTEND;TZID=Asia/Tokyo:20261221T120000
@@ -606,11 +609,11 @@ LOCATION:Tsutenkaku
 GEO:34.6525;135.5063
 URL:https://www.klook.com/pt-BR/activity/76766-osaka-tsutenkaku-admission-
  ticket/
-DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: Voucher digital: mostrem 
- o QR na entrada da torre. O escorregador (Tower Slider) é no horário ma
- rcado\, 11:00.\n\nMapa: https://www.google.com/maps/search/?api=1&query=T
- sutenkaku\nKlook: https://www.klook.com/pt-BR/activity/76766-osaka-tsuten
- kaku-admission-ticket/
+DESCRIPTION:✅ Pago · 2 pessoas\n\nNa entrada: São 2 QR: o do escorrega
+ dor (Tower Slider\, 11:00) e o do mirante (11:30). Entrada pelo subsolo B
+ 1F. Leiam antes as regras do escorregador.\n\nMapa: https://www.google.co
+ m/maps/search/?api=1&query=Tsutenkaku\nKlook: https://www.klook.com/pt-BR
+ /activity/76766-osaka-tsutenkaku-admission-ticket/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Torre Tsutenkaku + escorregador gigante
@@ -618,7 +621,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-dia-14@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -630,7 +633,7 @@ DESCRIPTION:10:00 — Check-out da cápsula (Terminal 2) e ônibus grátis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL2331@pedrolofiego.github.io
 DTSTART:20261207T213500Z
 DTEND:20261208T071500Z
@@ -646,7 +649,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL2008@pedrolofiego.github.io
 DTSTART:20261208T104000Z
 DTEND:20261208T121000Z
@@ -662,7 +665,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL0861@pedrolofiego.github.io
 DTSTART:20261208T131500Z
 DTEND:20261209T024500Z
@@ -679,7 +682,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL0862@pedrolofiego.github.io
 DTSTART:20261222T043500Z
 DTEND:20261222T184000Z
@@ -696,7 +699,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL1403@pedrolofiego.github.io
 DTSTART:20261223T062500Z
 DTEND:20261223T075000Z
@@ -712,7 +715,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-voo-KL2374@pedrolofiego.github.io
 DTSTART:20261223T091500Z
 DTEND:20261223T193000Z
@@ -728,7 +731,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-in-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261209T150000
 DTEND;TZID=Asia/Tokyo:20261209T153000
@@ -745,7 +748,7 @@ DESCRIPTION:Endereço: 1-10-11 Nihombashi Bakurocho\, Chuo-ku\, Tokyo 103-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-out-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T093000
 DTEND;TZID=Asia/Tokyo:20261214T100000
@@ -766,7 +769,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-in-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T140000
 DTEND;TZID=Asia/Tokyo:20261214T143000
@@ -784,7 +787,7 @@ DESCRIPTION:Endereço: 52 Kasaboko-cho\, Shijo-dori Aburanokoji Higashiiru
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-out-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T103000
 DTEND;TZID=Asia/Tokyo:20261217T110000
@@ -805,7 +808,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-in-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T150000
 DTEND;TZID=Asia/Tokyo:20261217T153000
@@ -821,7 +824,7 @@ DESCRIPTION:Endereço: 3-2-6 Azuchimachi\, Chuo-ku\, Osaka\nTelefone: +81
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-out-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T100000
@@ -840,7 +843,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-in-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T140000
 DTEND;TZID=Asia/Tokyo:20261221T143000
@@ -861,7 +864,7 @@ DESCRIPTION:Endereço: Narita International Airport Terminal 2 (B1)\, 1-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-hotel-out-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261222T093000
 DTEND;TZID=Asia/Tokyo:20261222T100000
@@ -885,7 +888,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-trem-tq-ky@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T101200
 DTEND;TZID=Asia/Tokyo:20261214T122300
@@ -903,7 +906,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-trem-aoniyoshi@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261215T155500
 DTEND;TZID=Asia/Tokyo:20261215T163100
@@ -922,7 +925,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-trem-ky-os@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T100000
 DTEND;TZID=Asia/Tokyo:20261217T104500
@@ -940,7 +943,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T163901Z
+DTSTAMP:20261130T164601Z
 UID:voaja-japao-trem-os-nrt@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T141500
 DTEND;TZID=Asia/Tokyo:20261221T181500

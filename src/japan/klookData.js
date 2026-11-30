@@ -109,7 +109,7 @@ export const KLOOK_ITEMS = [
   },
   {
     id: "tsutenkaku", city: "osaka", status: "pago",
-    howTo: "Voucher digital: mostrem o QR na entrada da torre. O escorregador (Tower Slider) é no horário marcado, 11:00.",
+    howTo: "São 2 QR: o do escorregador (Tower Slider, 11:00) e o do mirante (11:30). Entrada pelo subsolo B1F. Leiam antes as regras do escorregador.",
     paidUSD: 32.49,
     day: "Seg 21/12", dateISO: "2026-12-21", time: "11:00", duration: "~1h",
     name: "Torre Tsutenkaku + escorregador gigante",
@@ -146,7 +146,7 @@ export const KLOOK_ITEMS = [
   },
   {
     id: "cupom-bic", city: "toquio", status: "pago",
-    howTo: "Mostrem o cupom no caixa junto com o passaporte (para o tax-free). Desconto soma com a isenção de imposto.",
+    howTo: "⚠️ O PDF guardado VENCEU em 31/10/2026. Peguem um cupom novo, grátis, na Klook antes da viagem. Depois, é mostrar no caixa junto com o passaporte.",
     paidUSD: 0,
     day: "Qua 09/12", dateISO: "2026-12-09", time: "Vale a viagem toda", duration: "—",
     name: "Cupom de desconto Bic Camera (grátis)",
@@ -163,7 +163,7 @@ export const KLOOK_ITEMS = [
   },
   {
     id: "yomiuriland", city: "toquio", status: "pago",
-    howTo: "Passe “After Pass”: só entra depois das 15:00. QR do voucher na catraca da entrada principal (depois do teleférico da estação Keio-Yomiuri-Land).",
+    howTo: "Passe “After Pass”: só entra depois das 15:00, com passaporte não japonês. ⚠️ O ingresso diz que não entra quem tem tatuagem: confirmar a regra com o parque antes. QR do voucher na catraca da entrada principal (depois do teleférico da estação Keio-Yomiuri-Land).",
     paidUSD: 38.79,
     day: "Dom 13/12", dateISO: "2026-12-13", time: "17:00 (entrada após 15h)", duration: "~3h",
     name: "Yomiuriland — parque + iluminação de Natal (Jewellumination)",
@@ -217,7 +217,7 @@ export const KLOOK_ITEMS = [
   },
   {
     id: "harukas", city: "osaka", status: "pago",
-    howTo: "E-ticket com QR: a bilheteria/entrada do Harukas 300 fica no 16º andar do Abeno Harukas (elevador direto do térreo). Vale qualquer horário do dia.",
+    howTo: "Balcão de informações no 16º andar do Abeno Harukas. Mostrem o e-ticket original: print de tela não vale. Vale qualquer horário do dia.",
     paidUSD: 24.75,
     day: "Seg 21/12", dateISO: "2026-12-21", time: "09:30 (entrada livre no dia)", duration: "~1h",
     name: "Mirante Harukas 300 — o mais alto de Osaka",
@@ -236,7 +236,7 @@ export const KLOOK_ITEMS = [
   // ================= 03/11 — Universal (pedido do Pedro) =================
   {
     id: "usj", city: "osaka", status: "pago",
-    howTo: "Na catraca do parque: QR do Studio Pass (um por pessoa, no mesmo PDF). Nos brinquedos: QR do Express Pass de cada um (pessoa 1 e pessoa 2). Mario Kart e Donkey Kong têm horário impresso no Express — cheguem no horário. Harry Potter e JAWS: uma vez, a qualquer hora.",
+    howTo: "⚠️ Levem o Studio Pass IMPRESSO (um por pessoa): o ingresso pede impressão e não aceita foto nem print. Levem o passaporte. Nos brinquedos: QR do Express Pass de cada um (pessoa 1 e pessoa 2). Mario Kart e Donkey Kong têm horário impresso no Express — cheguem no horário. Harry Potter e JAWS: uma vez, a qualquer hora.",
     paidUSD: 414.4,
     day: "Sáb 19/12", dateISO: "2026-12-19", time: "Dia todo (horários no voucher)", duration: "Dia inteiro (~8h30–19h)",
     name: "Universal Studios Japan + Express Pass 4 (Minecart & JAWS)",
