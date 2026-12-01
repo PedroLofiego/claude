@@ -337,7 +337,7 @@ export const ACTIVITIES = [
     },
     tickets: { where: "Gratuito", when: "—", sellsOut: "Não", tip: "Vá em dia de semana. O ângulo clássico é da passarela no meio da Keyakizaka." },
     bestTime: "17h–18h30 em dia útil.",
-    december: "É o auge exatamente nas datas de vocês. Já está no roteiro: sábado 12/12, às 19:00.",
+    december: "É o auge exatamente nas datas de vocês. Já está no roteiro: sábado 12/12, às 20:00.",
     swapFor: "Já contemplado no roteiro proposto de sábado.",
     inBase: true,
     combines: ["t-tokyo-tower", "t-mori"],
