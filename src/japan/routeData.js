@@ -73,9 +73,10 @@ export const ROUTE_DAYS = [
     from: "Comfort Hotel Tokyo Higashi Nihombashi", end: "Comfort Hotel Tokyo Higashi Nihombashi",
     sleep: "Comfort Hotel Higashi Nihombashi",
     slots: [
-      { time: "08:00", kind: "comida", what: "Café da manhã leve no Mercado de Tsukiji por conta própria: omelete tamagoyaki, sushi, ostras.", map: "Tsukiji Outer Market" },
-      { time: "09:00", kind: "transp", what: "Metrô Tsukiji → Tameike-Sanno, ~15 min (linha Hibiya, troca em Ginza para a linha Ginza; ¥178). Saída 7, 3 min a pé." },
-      { time: "09:20", kind: "perna", what: "⛩️ 🆓 Hie Shrine (Sanno): a escadaria de portões vermelhos no meio dos prédios (~45 min). Grátis, aberto das 6:00 às 17:00, segundo guias. É a parada para cortar se quiserem um dia mais leve.", map: "Hie Shrine Akasaka" },
+      { time: "08:00", kind: "comida", what: "Mercado de Tsukiji (a feira famosa): volta rápida e um petisco, como o omelete tamagoyaki. Guardem a fome para a parada seguinte e para o Yoshino.", map: "Tsukiji Outer Market" },
+      { time: "08:35", kind: "comida", what: "💰 Tsukiji Uogashi, colado à feira: praça de alimentação Uogashi Shokudo, no 3º andar do prédio Odawarabashi (abre às 7:00). Visitantes descrevem como mais barato e mais calmo que a feira. Levem dinheiro vivo. No térreo (balcões de peixe) turistas só depois das 9:00. Confirmar que abre em 12/12.", map: "Tsukiji Uogashi Odawarabashi" },
+      { time: "09:15", kind: "transp", what: "Metrô Tsukiji → Tameike-Sanno, ~15 min (linha Hibiya, troca em Ginza para a linha Ginza; ¥178). Saída 7, 3 min a pé." },
+      { time: "09:35", kind: "perna", what: "⛩️ 🆓 Hie Shrine (Sanno): a escadaria de portões vermelhos no meio dos prédios (~40 min). Grátis, aberto das 6:00 às 17:00, segundo guias. É a parada para cortar se quiserem um dia mais leve.", map: "Hie Shrine Akasaka" },
       { time: "10:15", kind: "transp", what: "Metrô Ginza direto: Tameike-Sanno → Nihombashi (9 min, ¥178)." },
       { time: "10:40", kind: "comida", what: "⭐ Lista da Gio: Yoshino Sushi Honten — sushi tradicional desde 1879, 1 min da estação Nihombashi. SEM RESERVA: fila às 10:40, abre às 11:00 (sábado até 14:00, último pedido 13:45). Almoço só em DINHEIRO: nigiri ¥2.750, ¥3.300 ou ¥3.850; chirashi ¥2.750 ou ¥3.300. Reserva, se quiserem tentar, só por telefone: 03-3274-3001 (não aceitam por hotel).", map: "Yoshino Sushi Honten Nihonbashi" },
       { time: "12:30", kind: "perna", what: "Ginza: no sábado a avenida Chuo-dori fecha para carros à tarde. Itoya (papelaria), Uniqlo e o depachika (andar de comida) do Mitsukoshi.", map: "Ginza Chuo-dori" },
@@ -84,7 +85,7 @@ export const ROUTE_DAYS = [
       { time: "16:50", kind: "transp", what: "A pé até Shimbashi (~5 min) e metrô Toei Asakusa até Daimon (1 parada)." },
       { time: "17:10", kind: "perna", what: "📸 Templo Zojo-ji com a Tokyo Tower ACESA atrás do telhado: a foto clássica da torre, de graça (o pátio; o salão fecha antes). Não precisa subir na torre.", map: "Zojo-ji" },
       { time: "17:45", kind: "perna", what: "A pé até Azabudai Hills (~15 min): mercado de Natal. Se sobrar pique depois do jantar, a avenida Keyakizaka iluminada em Roppongi Hills fica a 1 parada (metrô Hibiya, Kamiyacho → Roppongi).", map: "Azabudai Hills" },
-      { time: "19:00", kind: "comida", what: "⭐ Lista da Gio: Sushi Azabu — omakase no 3º andar do Azabudai Hills Tower Plaza, a 5 min da Tokyo Tower. RESERVAR no TableCheck. A Gio viu ¥4.800, mas o TableCheck mostra cursos de ¥6.000 a ¥12.500: conferir o preço do jantar na reserva.", map: "Sushi Azabu Azabudai Hills" },
+      { time: "19:45", kind: "comida", what: "⭐ Lista da Gio — A DECIDIR: Sushi Azabu, 3º andar do Azabudai Hills Tower Plaza. Ainda não reservado. Jantar ¥9.800 ou ¥15.000 por pessoa + 1 bebida (os ¥4.800 são só o almoço de dia útil). Em 01/12 havia vaga às 17:30 e 19:45, não às 19:00. Cancelar a 3 dias ou menos cobra 100%. Plano B: jantar mais barato no próprio Azabudai Hills.", map: "Sushi Azabu Azabudai Hills" },
     ],
   },
   {
