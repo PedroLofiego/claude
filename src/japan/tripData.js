@@ -261,9 +261,9 @@ export const LOGISTICS_NOTES = [
       "O passe de 14 dias custa ¥80.000 (¥84.000 a partir de 01/10/2026). O trajeto Tóquio↔Kyoto↔Osaka↔Tóquio em passagens avulsas sai por volta de ¥30.000–35.000 por pessoa. Só compensaria com muito mais trechos de trem-bala do que este roteiro tem.",
   },
   {
-    title: "Bagagem entre cidades — considerar takkyubin",
+    title: "🧳 Malas: 2 de bordo + 1 grande",
     body:
-      "Serviços como Yamato Transport (kuroneko) recolhem a mala grande no hotel de manhã e entregam no próximo hotel no dia seguinte, por ¥2.000–3.000 por mala. Vale muito a pena em Tóquio→Kyoto e Kyoto→Osaka: vocês viajam de shinkansen só com mochila. Pedir na recepção com um dia de antecedência.",
+      "As de bordo (até 12 kg somadas com a bolsa) vão sempre com vocês. A grande é enviada em 13/12 do Comfort Hotel direto para o Travelodge Honmachi (entrega 17/12; se não aceitarem essa data, 16/12), sem passar por Kyoto: ~¥4.480 se tiver mais de 160 cm, ~¥3.160 até 160 cm/25 kg. Na volta, acima de 160 cm ela vai por takkyubin para Narita Terminal 1, com coleta até 20/12 (+ ¥660); até 160 cm vai no trem de 21/12 sem reserva. Seus assentos NÃO são de bagagem: acima de 160 cm no trem-bala a taxa é ¥1.000. KLM: limite de 158 cm e 23 kg por mala; acima disso paga taxa. Nada de passaporte, dinheiro ou eletrônicos na mala enviada. Na recepção: 'Takkyubin, please. Send this suitcase to Travelodge Honmachi Osaka, delivery on December 17.'",
   },
 ];
 
@@ -546,7 +546,7 @@ export const BUDGET_LINES = [
   { id: "b-aoniyoshi", label: "Aoniyoshi Nara → Kyoto, 2 assentos (Kintetsu)", brl: 51, sub: "Pago em 30/11: ¥1.460 os dois — em reais é estimado; o valor exato vem na fatura", group: "transporte", status: "pago" },
   { id: "b-trens-resto", label: "Tarifa Nara → Kyoto + Hankyu Kyoto → Osaka (PRiVACE) + ônibus Tóquio → Narita", brl: 104, sub: "¥760 + ¥910 + ¥1.500 = ¥3.170 por pessoa", perPerson: true, group: "transporte", status: "estimado" },
   { id: "b-local", label: "Metrô, trens locais e ônibus no Suica (14 dias)", brl: LOCAL_BRL, sub: `≈ ¥${LOCAL_YEN.toLocaleString("pt-BR")} por pessoa pelo plano de trens, dia a dia, + 20% de folga (inclui Narita → hotel, Kobe, Universal e o bate-volta)`, perPerson: true, group: "transporte", status: "estimado" },
-  { id: "b-malas", label: "Envio das malas grandes entre hotéis (takkyubin)", brl: 330, sub: "~¥2.500 por mala × 2 malas × 2 envios (Tóquio → Kyoto e Kyoto → Osaka)", group: "transporte", status: "estimado" },
+  { id: "b-malas", label: "Envio da mala grande (takkyubin): Tóquio → Osaka e Osaka → Narita", brl: 336, sub: "~¥4.480 + ~¥4.480 + ¥660 do aeroporto (o 2º trecho é estimado; até 160 cm a volta é no trem e cai para ~R$ 110)", group: "transporte", status: "estimado" },
   { id: "b-diario", label: "Alimentação e gastos diários", brl: 3900, sub: "R$ 300 por pessoa por dia × 13 dias", perPerson: true, group: "diario", status: "estimado" },
 ];
 
@@ -563,6 +563,8 @@ export const CHECKLIST = [
   { id: "c-aoniyoshi-celular", label: "Antes de 15/12: testar no celular a abertura do bilhete do Aoniyoshi (site da Kintetsu → Review, com data, número da reserva e e-mail). Print não vale" },
   { id: "c-esim", label: "Configurar eSIM ou reservar Wi-Fi portátil" },
   { id: "c-seguro", label: "Contratar seguro viagem" },
+  { id: "c-mala-medir", label: "Medir a mala grande com rodinhas e alça (KLM: 158 cm; trem-bala: 160 cm) e ver a taxa da KLM em My Trip se passar" },
+  { id: "c-mala-travelodge", label: "Perguntar ao Travelodge Honmachi se recebe a mala enviada antes do check-in de 17/12" },
   { id: "c-suica", label: "Suica: o Pedro já tem; a Gio precisa do dela (no iPhone, na Carteira, ou Welcome Suica no aeroporto). Deixar ~¥3.000 de saldo em cada" },
   { id: "c-banco", label: "Avisar o banco/cartão sobre a viagem, para evitar bloqueio" },
   { id: "c-yoshino-dinheiro", label: "Yoshino Sushi (sáb 12/12): sem reserva, estar na fila às 10:40 e levar dinheiro (~¥3.850 por pessoa). Opcional: tentar reservar por telefone, +81 3-3274-3001" },

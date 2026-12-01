@@ -15,7 +15,7 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-1@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
@@ -37,7 +37,7 @@ DESCRIPTION:11:45 — Pouso em Narita. Trem Access Express direto até Hig
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-2@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -67,7 +67,7 @@ DESCRIPTION:09:30 — Templo Senso-ji e a rua Nakamise cedo\, antes da mul
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-samurai-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261210T133000
 DTEND;TZID=Asia/Tokyo:20261210T143000
@@ -88,7 +88,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-3@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
@@ -123,7 +123,7 @@ DESCRIPTION:10:00 — Santuário Meiji Jingu — floresta no meio da cidad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-4@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -177,33 +177,38 @@ DESCRIPTION:08:00 — Mercado de Tsukiji (a feira famosa): volta rápida e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-5@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🇯🇵 Dia 5 · Shimokitazawa + Shinjuku + Yomiuriland
-DESCRIPTION:Manhã — Manhã devagar (a Gio rende mais à tarde). Deixar 
- a mala grande pronta para o takkyubin.\n11:00 — Shimokitazawa: brechós
- \, lojas vintage e cafés (só um lanche\, o almoço é o udon).\n13:00 
- — ⭐ Lista da Gio: Udon Shin — o udon carbonara com tempurá de baco
- n (~¥2.290)\, em Yoyogi\, 10 min a pé de Shinjuku. Funciona com senha: 
- um pega a senha ao chegar e vocês esperam passeando por perto. Só dinhe
- iro.\n14:45 — Shinjuku: depachika da Isetan\, Don Quijote e a cabeça d
- o Godzilla em Kabukicho.\n15:45 — Linha Keio\, de Shinjuku até Keio-Yo
- miuri-Land (~40 min)\, e o teleférico do parque.\n17:00 — Yomiuriland 
- + Jewellumination: brinquedos e o show de luzes de Natal (~3h). Jantar no
-  parque.\n20:30 — Volta ao hotel (~1h).\n\nRota do dia no Google Maps: 
- https://www.google.com/maps/dir/Comfort%20Hotel%20Tokyo%20Higashi%20Nihom
- bashi/Shimokitazawa/Udon%20Shin%20Yoyogi/Shinjuku%20Isetan/Yomiuriland/Co
- mfort%20Hotel%20Tokyo%20Higashi%20Nihombashi/\n\nDorme em: Comfort Hotel 
- Higashi Nihombashi\n\nDica: Pedir na recepção\, até a noite do dia 13\
- , o envio da mala grande para o hotel de Kyoto (takkyubin\, ~¥2.500 por 
- mala).\n\nRoteiro completo: https://pedrolofiego.github.io/claude/#/japao
- /roteiro/rota
+DESCRIPTION:Manhã — Manhã devagar (a Gio rende mais à tarde). 🧳 An
+ tes de sair: deixar a mala grande fechada na recepção para o takkyubin 
+ DIRETO PARA OSAKA (entrega 17/12). Perguntem na véspera o horário-limit
+ e da coleta. Se a recepção só aceitar à noite\, entreguem na volta.\n
+ 11:00 — Shimokitazawa: brechós\, lojas vintage e cafés (só um lanche
+ \, o almoço é o udon).\n13:00 — ⭐ Lista da Gio: Udon Shin — o udo
+ n carbonara com tempurá de bacon (~¥2.290)\, em Yoyogi\, 10 min a pé d
+ e Shinjuku. Funciona com senha: um pega a senha ao chegar e vocês espera
+ m passeando por perto. Só dinheiro.\n14:45 — Shinjuku: depachika da Is
+ etan\, Don Quijote e a cabeça do Godzilla em Kabukicho.\n15:45 — Linha
+  Keio\, de Shinjuku até Keio-Yomiuri-Land (~40 min)\, e o teleférico do
+  parque.\n17:00 — Yomiuriland + Jewellumination: brinquedos e o show de
+  luzes de Natal (~3h). Jantar no parque.\n20:30 — Volta ao hotel (~1h).
+ \n\nRota do dia no Google Maps: https://www.google.com/maps/dir/Comfort%2
+ 0Hotel%20Tokyo%20Higashi%20Nihombashi/Shimokitazawa/Udon%20Shin%20Yoyogi/
+ Shinjuku%20Isetan/Yomiuriland/Comfort%20Hotel%20Tokyo%20Higashi%20Nihomba
+ shi/\n\nDorme em: Comfort Hotel Higashi Nihombashi\n\nDica: Mala grande: 
+ enviar hoje da recepção direto para o hotel de Osaka\, pulando Kyoto (t
+ akkyubin\, ~¥4.480 acima de 160 cm). Para Kyoto vão só as malas de bor
+ do. Na recepção: “Takkyubin\, please. Send this suitcase to Travelodg
+ e Honmachi Osaka\, delivery on December 17.” Fiquem com o recibo.\n\nRo
+ teiro completo: https://pedrolofiego.github.io/claude/#/japao/roteiro/rot
+ a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-yomiuriland@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261213T170000
 DTEND;TZID=Asia/Tokyo:20261213T200000
@@ -228,7 +233,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-6@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -252,7 +257,7 @@ DESCRIPTION:10:12 — ✅ Trem-bala NOZOMI 23 Tóquio 10:12 → Kyoto 12:2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-7@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -288,7 +293,7 @@ DESCRIPTION:08:10 — Ônibus ou táxi até a Estação de Kyoto (~20 min)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-8@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -304,17 +309,17 @@ DESCRIPTION:07:00 — Fushimi Inari vazio. Pedro sobe a montanha inteira (
  arde.\n18:00 — ⭐ Lista da Gio: Yuu — okonomiyaki e teppanyaki em Gi
  on\, na rua Hanamikoji (~¥2.000–3.000 por pessoa). Abre às 18:00\, s
  ó jantar\; aceita reserva por telefone (+81 75-533-0788). Plano B famoso
-  do TikTok\, a 5 min: Gion Tanto (sem reserva\, fila). Mala grande para O
- saka por takkyubin.\n\nRota do dia no Google Maps: https://www.google.com
- /maps/dir/HOTEL%20MYSTAYS%20Kyoto%20Shijo/Fushimi%20Inari%20Taisha/teamLa
- b%20Biovortex%20Kyoto/Kyoto%20Ramen%20Koji/Kiyomizu-dera/Yasaka%20Shrine/
- Yuu%20Gion%20Tominagacho%20Kyoto%20teppanyaki/HOTEL%20MYSTAYS%20Kyoto%20S
- hijo/\n\nDorme em: MYSTAYS Kyoto Shijo\n\nRoteiro completo: https://pedro
- lofiego.github.io/claude/#/japao/roteiro/rota
+  do TikTok\, a 5 min: Gion Tanto (sem reserva\, fila).\n\nRota do dia no 
+ Google Maps: https://www.google.com/maps/dir/HOTEL%20MYSTAYS%20Kyoto%20Sh
+ ijo/Fushimi%20Inari%20Taisha/teamLab%20Biovortex%20Kyoto/Kyoto%20Ramen%20
+ Koji/Kiyomizu-dera/Yasaka%20Shrine/Yuu%20Gion%20Tominagacho%20Kyoto%20tep
+ panyaki/HOTEL%20MYSTAYS%20Kyoto%20Shijo/\n\nDorme em: MYSTAYS Kyoto Shijo
+ \n\nRoteiro completo: https://pedrolofiego.github.io/claude/#/japao/rotei
+ ro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-teamlab-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261216T110000
 DTEND;TZID=Asia/Tokyo:20261216T123000
@@ -334,7 +339,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-9@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -360,23 +365,24 @@ DESCRIPTION:07:30 — Check-out e deixar as mochilas na recepção do MYST
   espetinho de wagyu\, ouriço.\n15:00 — 🆓 Santuário Namba Yasaka: o
   palco em forma de cabeça de leão gigante (12 m). Grátis\, até as 17:
  00\; ~6 min a pé da estação Namba (~15 min do Kuromon).\n16:00 — Che
- ck-in e descanso.\n18:00 — Iluminação no Castelo de Osaka (~1h).\n19:
- 30 — ⭐ Lista da Gio: Dotonbori: gyoza no Osaka Ohsho (~¥650) e takoy
- aki de rua (~¥650\, Kukuru ou Wanaka). Depois\, noite de bar — desejo 
- dos dois.\n\nRota do dia no Google Maps: https://www.google.com/maps/dir/
- HOTEL%20MYSTAYS%20Kyoto%20Shijo/Togetsukyo%20Bridge/Arashiyama%20Bamboo%2
- 0Grove/Saga%20Toriimoto%20Preserved%20Street/Adashino%20Nenbutsu-ji/Kurom
- on%20Market/Namba%20Yasaka%20Shrine/Osaka%20Castle%20Nishinomaru%20Garden
- /Osaka%20Ohsho%20Dotonbori/Travelodge%20Honmachi%20Osaka/\n\nDorme em: Tr
- avelodge Honmachi\n\nDica: Manhã com muita caminhada (~5 km\, plana com 
- leve subida\, não é trilha): tênis confortável. Se a Gio cansar\, vol
- tem de táxi do templo até a estação Arashiyama. Com neve\, gelo ou al
- erta de vento forte o templo fecha.\n\nRoteiro completo: https://pedrolof
- iego.github.io/claude/#/japao/roteiro/rota
+ ck-in e descanso. 🧳 A mala grande\, enviada de Tóquio\, deve estar na
+  recepção.\n18:00 — Iluminação no Castelo de Osaka (~1h).\n19:30 
+ — ⭐ Lista da Gio: Dotonbori: gyoza no Osaka Ohsho (~¥650) e takoyaki
+  de rua (~¥650\, Kukuru ou Wanaka). Depois\, noite de bar — desejo dos
+  dois.\n\nRota do dia no Google Maps: https://www.google.com/maps/dir/HOT
+ EL%20MYSTAYS%20Kyoto%20Shijo/Togetsukyo%20Bridge/Arashiyama%20Bamboo%20Gr
+ ove/Saga%20Toriimoto%20Preserved%20Street/Adashino%20Nenbutsu-ji/Kuromon%
+ 20Market/Namba%20Yasaka%20Shrine/Osaka%20Castle%20Nishinomaru%20Garden/Os
+ aka%20Ohsho%20Dotonbori/Travelodge%20Honmachi%20Osaka/\n\nDorme em: Trave
+ lodge Honmachi\n\nDica: Manhã com muita caminhada (~5 km\, plana com lev
+ e subida\, não é trilha): tênis confortável. Se a Gio cansar\, voltem
+  de táxi do templo até a estação Arashiyama. Com neve\, gelo ou alert
+ a de vento forte o templo fecha.\n\nRoteiro completo: https://pedrolofieg
+ o.github.io/claude/#/japao/roteiro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-osaka-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T180000
 DTEND;TZID=Asia/Tokyo:20261217T190000
@@ -396,7 +402,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-10@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -419,7 +425,7 @@ DESCRIPTION:09:30 — JR de Osaka até Sannomiya (~25 min) e metrô até S
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-kobe-ropeway@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T103000
 DTEND;TZID=Asia/Tokyo:20261218T123000
@@ -440,7 +446,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-kobe-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T173000
 DTEND;TZID=Asia/Tokyo:20261218T190000
@@ -460,7 +466,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-11@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -481,7 +487,7 @@ DESCRIPTION:07:45 — Metrô Chuo até Bentencho e linha JR Yumesaki até
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-usj@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261219T083000
 DTEND;TZID=Asia/Tokyo:20261219T183000
@@ -507,48 +513,51 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-12@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🇯🇵 Dia 12 · 🛍️ Dia das compras: Umeda + Namba + matcha
   + Dotonbori
-DESCRIPTION:10:00 — ⭐ Lista da Gio: Onigiri Gorichan\, café da manhã
-  — a loja principal fica em Nakazakicho\, 1 min do metrô (não no Kuro
- mon). Abre cedo e costuma ter fila.\n10:45 — Nakazakicho: casinhas anti
- gas com cafés e brechós\, a 10 min a pé de Umeda.\n12:00 — Almoço e
- m Umeda (andares de restaurante das lojas de departamento).\n13:00 — 
- 🛍️ Eletrônicos na Yodobashi Umeda\, uma das maiores lojas do Japão
- \, ao lado da estação: câmeras\, fones\, relógios\, gadgets. Tax-free
-  com passaporte (perguntem no caixa onde é o balcão). Comparem com a Bi
- c Camera (cupom do Klook) se o preço da Yodobashi não agradar.\n14:45 
- — 🎁 Presentes de comida no depachika (subsolo) da Hankyu Umeda: doce
- s\, chá e biscoitos em caixa embrulhada. Na base do Umeda Sky tem o merc
- ado de Natal alemão (grátis\, sem subir no mirante).\n15:45 — Metrô 
- Midosuji até Honmachi (2 paradas): deixar as sacolas no hotel.\n16:15 
- — 🎁 Presentes baratos e em quantidade: Shinsaibashi-suji\, Daiso e o
-  Don Quijote de Dotonbori (o da roda-gigante\; usem o cupom do Klook) —
-  KitKat de sabores japoneses\, doces\, cosméticos\, máscaras faciais. C
- onferir no voucher o endereço da aula de matcha.\n18:00 — Aula de matc
- ha e doces japoneses (~1h).\n19:30 — Barquinho no canal de Dotonbori (2
- 0 min).\n20:00 — ⭐ Lista da Gio: Jantar de despedida: Yakiniku Like\,
-  churrasco individual na chapa (~¥580) — o Google Maps mostra a unidad
- e mais perto de Namba. Depois\, bar em Dotonbori.\n\nRota do dia no Googl
- e Maps: https://www.google.com/maps/dir/Travelodge%20Honmachi%20Osaka/Oni
- giri%20Gorichan%20Nakazaki/Nakazakicho/Yodobashi%20Umeda/Hankyu%20Umeda%2
- 0Main%20Store/Don%20Quijote%20Dotonbori/Minatomachi%20pier%20Dotonbori%20
- Daikokubashi/Yakiniku%20Like%20Namba/Travelodge%20Honmachi%20Osaka/\n\nDo
- rme em: Travelodge Honmachi\n\nDica: Dia de compras de eletrônicos e pre
- sentes\, no fim da viagem para não carregar sacola. Levem os passaportes
- : acima de ¥5.000 na mesma loja e no mesmo dia\, peçam tax-free. Desde 
- 01/11/2026 paga-se o preço cheio e os 10% voltam em Narita no dia 22 —
-  guardem as compras tax-free na mala de mão. Usem as fotos de preço tir
- adas em Akihabara para comparar.\n\nRoteiro completo: https://pedrolofieg
- o.github.io/claude/#/japao/roteiro/rota
+DESCRIPTION:09:30 — 🧳 Se a mala grande passar de 160 cm: antes de sai
+ r\, despachar na recepção (takkyubin para Narita Airport Terminal 1\, v
+ oo KLM de 22/12). Confirmem o horário da coleta na véspera.\n10:00 — 
+ ⭐ Lista da Gio: Onigiri Gorichan\, café da manhã — a loja principal
+  fica em Nakazakicho\, 1 min do metrô (não no Kuromon). Abre cedo e cos
+ tuma ter fila.\n10:45 — Nakazakicho: casinhas antigas com cafés e brec
+ hós\, a 10 min a pé de Umeda.\n12:00 — Almoço em Umeda (andares de r
+ estaurante das lojas de departamento).\n13:00 — 🛍️ Eletrônicos na
+  Yodobashi Umeda\, uma das maiores lojas do Japão\, ao lado da estação
+ : câmeras\, fones\, relógios\, gadgets. Tax-free com passaporte (pergun
+ tem no caixa onde é o balcão). Comparem com a Bic Camera (cupom do Kloo
+ k) se o preço da Yodobashi não agradar.\n14:45 — 🎁 Presentes de co
+ mida no depachika (subsolo) da Hankyu Umeda: doces\, chá e biscoitos em 
+ caixa embrulhada. Na base do Umeda Sky tem o mercado de Natal alemão (gr
+ átis\, sem subir no mirante).\n15:45 — Metrô Midosuji até Honmachi (
+ 2 paradas): deixar as sacolas no hotel.\n16:15 — 🎁 Presentes baratos
+  e em quantidade: Shinsaibashi-suji\, Daiso e o Don Quijote de Dotonbori 
+ (o da roda-gigante\; usem o cupom do Klook) — KitKat de sabores japones
+ es\, doces\, cosméticos\, máscaras faciais. Conferir no voucher o ender
+ eço da aula de matcha.\n18:00 — Aula de matcha e doces japoneses (~1h)
+ .\n19:30 — Barquinho no canal de Dotonbori (20 min).\n20:00 — ⭐ Lis
+ ta da Gio: Jantar de despedida: Yakiniku Like\, churrasco individual na c
+ hapa (~¥580) — o Google Maps mostra a unidade mais perto de Namba. Dep
+ ois\, bar em Dotonbori.\n\nRota do dia no Google Maps: https://www.google
+ .com/maps/dir/Travelodge%20Honmachi%20Osaka/Onigiri%20Gorichan%20Nakazaki
+ /Nakazakicho/Yodobashi%20Umeda/Hankyu%20Umeda%20Main%20Store/Don%20Quijot
+ e%20Dotonbori/Minatomachi%20pier%20Dotonbori%20Daikokubashi/Yakiniku%20Li
+ ke%20Namba/Travelodge%20Honmachi%20Osaka/\n\nDorme em: Travelodge Honmach
+ i\n\nDica: Dia de compras de eletrônicos e presentes\, no fim da viagem 
+ para não carregar sacola. Levem os passaportes: acima de ¥5.000 na mesm
+ a loja e no mesmo dia\, peçam tax-free. Desde 01/11/2026 paga-se o preç
+ o cheio e os 10% voltam em Narita no dia 22 — guardem as compras tax-fr
+ ee na mala de mão. Usem as fotos de preço tiradas em Akihabara para com
+ parar.\n\nRoteiro completo: https://pedrolofiego.github.io/claude/#/japao
+ /roteiro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-matcha-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261220T180000
 DTEND;TZID=Asia/Tokyo:20261220T190000
@@ -569,7 +578,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dotonbori-boat@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261220T193000
 DTEND;TZID=Asia/Tokyo:20261220T195000
@@ -591,30 +600,32 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-13@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🇯🇵 Dia 13 · Tennoji + Shinsekai → Narita
-DESCRIPTION:09:00 — Check-out e deixar a mala no hotel.\n09:30 — Miran
- te Harukas 300 (~1h).\n11:00 — Torre Tsutenkaku + escorregador gigante 
- (15 min a pé do Harukas).\n12:00 — ⭐ Lista da Gio: Kushikatsu Daruma
-  (~¥600) — aqui em Shinsekai fica a loja original\, a mesma rede da de
-  Dotonbori. Regra da casa: não molhar duas vezes no molho!\n13:30 — Bu
- scar a mala e metrô Midosuji até Shin-Osaka (12 min). ✅ Trem-bala NOZ
- OMI 256 Shin-Osaka 14:15 → Tóquio 16:45 — PAGO. Carro 13\, assentos 
- 8D e 8E (lado do Monte Fuji — passa por volta das 15:55). Na Estação 
- de Tóquio\, saída Yaesu\, ônibus TYO-NRT até Narita Terminal 2 (~1h10
- \, ¥1.500).\nNoite — Check-in na cápsula 9h\, no Terminal 2 de Narita
- .\n\nRota do dia no Google Maps: https://www.google.com/maps/dir/Travelod
- ge%20Honmachi%20Osaka/Abeno%20Harukas%20300/Tsutenkaku/Kushikatsu%20Darum
- a%20Shinsekai%20Main%20Store/9h%20nine%20hours%20Narita%20Airport/\n\nDor
- me em: 9h nine hours Narita (cápsula)\n\nRoteiro completo: https://pedro
- lofiego.github.io/claude/#/japao/roteiro/rota
+DESCRIPTION:09:00 — Check-out e deixar as malas de bordo no hotel. 🧳 
+ A mala grande acima de 160 cm já deve ter ido por takkyubin para Narita 
+ Terminal 1 (coleta até 20/12). Se for uma de até 160 cm\, vai no trem.\
+ n09:30 — Mirante Harukas 300 (~1h).\n11:00 — Torre Tsutenkaku + escor
+ regador gigante (15 min a pé do Harukas).\n12:00 — ⭐ Lista da Gio: K
+ ushikatsu Daruma (~¥600) — aqui em Shinsekai fica a loja original\, a 
+ mesma rede da de Dotonbori. Regra da casa: não molhar duas vezes no molh
+ o!\n13:30 — Buscar as malas e metrô Midosuji até Shin-Osaka (12 min).
+  ✅ Trem-bala NOZOMI 256 Shin-Osaka 14:15 → Tóquio 16:45 — PAGO. Ca
+ rro 13\, assentos 8D e 8E (lado do Monte Fuji — passa por volta das 15:
+ 55). Na Estação de Tóquio\, saída Yaesu\, ônibus TYO-NRT até Narita
+  Terminal 2 (~1h10\, ¥1.500).\nNoite — Check-in na cápsula 9h\, no Te
+ rminal 2 de Narita.\n\nRota do dia no Google Maps: https://www.google.com
+ /maps/dir/Travelodge%20Honmachi%20Osaka/Abeno%20Harukas%20300/Tsutenkaku/
+ Kushikatsu%20Daruma%20Shinsekai%20Main%20Store/9h%20nine%20hours%20Narita
+ %20Airport/\n\nDorme em: 9h nine hours Narita (cápsula)\n\nRoteiro compl
+ eto: https://pedrolofiego.github.io/claude/#/japao/roteiro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-harukas@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T103000
@@ -635,7 +646,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-tsutenkaku@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T110000
 DTEND;TZID=Asia/Tokyo:20261221T120000
@@ -656,19 +667,21 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-dia-14@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🇯🇵 Dia 14 · Volta para casa
 DESCRIPTION:10:00 — Check-out da cápsula (Terminal 2) e ônibus grátis
-  até o Terminal 1: o voo da KLM sai do Terminal 1.\n13:35 — Voo de vol
- ta saindo de Narita.\n\nRoteiro completo: https://pedrolofiego.github.io/
- claude/#/japao/roteiro/rota
+  até o Terminal 1: o voo da KLM sai do Terminal 1.\n10:30 — 🧳 Se a 
+ mala grande foi enviada: retirar no balcão da Yamato\, Terminal 1 (6:30
+ –22:30)\, depois do ônibus entre terminais\, com o recibo.\n13:35 — 
+ Voo de volta saindo de Narita.\n\nRoteiro completo: https://pedrolofiego.
+ github.io/claude/#/japao/roteiro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL2331@pedrolofiego.github.io
 DTSTART:20261207T213500Z
 DTEND:20261208T071500Z
@@ -684,7 +697,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL2008@pedrolofiego.github.io
 DTSTART:20261208T104000Z
 DTEND:20261208T121000Z
@@ -700,7 +713,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL0861@pedrolofiego.github.io
 DTSTART:20261208T131500Z
 DTEND:20261209T024500Z
@@ -717,7 +730,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL0862@pedrolofiego.github.io
 DTSTART:20261222T043500Z
 DTEND:20261222T184000Z
@@ -734,7 +747,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL1403@pedrolofiego.github.io
 DTSTART:20261223T062500Z
 DTEND:20261223T075000Z
@@ -750,7 +763,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-voo-KL2374@pedrolofiego.github.io
 DTSTART:20261223T091500Z
 DTEND:20261223T193000Z
@@ -766,7 +779,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-in-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261209T150000
 DTEND;TZID=Asia/Tokyo:20261209T153000
@@ -783,7 +796,7 @@ DESCRIPTION:Endereço: 1-10-11 Nihombashi Bakurocho\, Chuo-ku\, Tokyo 103-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-out-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T093000
 DTEND;TZID=Asia/Tokyo:20261214T100000
@@ -804,7 +817,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-in-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T140000
 DTEND;TZID=Asia/Tokyo:20261214T143000
@@ -822,7 +835,7 @@ DESCRIPTION:Endereço: 52 Kasaboko-cho\, Shijo-dori Aburanokoji Higashiiru
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-out-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T103000
 DTEND;TZID=Asia/Tokyo:20261217T110000
@@ -843,7 +856,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-in-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T150000
 DTEND;TZID=Asia/Tokyo:20261217T153000
@@ -859,7 +872,7 @@ DESCRIPTION:Endereço: 3-2-6 Azuchimachi\, Chuo-ku\, Osaka\nTelefone: +81
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-out-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T100000
@@ -878,7 +891,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-in-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T140000
 DTEND;TZID=Asia/Tokyo:20261221T143000
@@ -899,7 +912,7 @@ DESCRIPTION:Endereço: Narita International Airport Terminal 2 (B1)\, 1-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-hotel-out-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261222T093000
 DTEND;TZID=Asia/Tokyo:20261222T100000
@@ -923,7 +936,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-trem-tq-ky@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T101200
 DTEND;TZID=Asia/Tokyo:20261214T122300
@@ -941,7 +954,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-trem-aoniyoshi@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261215T155500
 DTEND;TZID=Asia/Tokyo:20261215T163100
@@ -960,7 +973,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-trem-ky-os@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T121200
 DTEND;TZID=Asia/Tokyo:20261217T125200
@@ -978,7 +991,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T135445Z
+DTSTAMP:20261201T215031Z
 UID:voaja-japao-trem-os-nrt@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T141500
 DTEND;TZID=Asia/Tokyo:20261221T181500

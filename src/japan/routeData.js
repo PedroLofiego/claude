@@ -95,7 +95,7 @@ export const ROUTE_DAYS = [
     from: "Comfort Hotel Tokyo Higashi Nihombashi", end: "Comfort Hotel Tokyo Higashi Nihombashi",
     sleep: "Comfort Hotel Higashi Nihombashi",
     slots: [
-      { time: "Manhã", kind: "livre", what: "Manhã devagar (a Gio rende mais à tarde). Deixar a mala grande pronta para o takkyubin." },
+      { time: "Manhã", kind: "livre", what: "Manhã devagar (a Gio rende mais à tarde). 🧳 Antes de sair: deixar a mala grande fechada na recepção para o takkyubin DIRETO PARA OSAKA (entrega 17/12). Perguntem na véspera o horário-limite da coleta. Se a recepção só aceitar à noite, entreguem na volta." },
       { time: "11:00", kind: "perna", what: "Shimokitazawa: brechós, lojas vintage e cafés (só um lanche, o almoço é o udon).", map: "Shimokitazawa" },
       { time: "13:00", kind: "comida", what: "⭐ Lista da Gio: Udon Shin — o udon carbonara com tempurá de bacon (~¥2.290), em Yoyogi, 10 min a pé de Shinjuku. Funciona com senha: um pega a senha ao chegar e vocês esperam passeando por perto. Só dinheiro.", map: "Udon Shin Yoyogi" },
       { time: "14:45", kind: "perna", what: "Shinjuku: depachika da Isetan, Don Quijote e a cabeça do Godzilla em Kabukicho.", map: "Shinjuku Isetan" },
@@ -103,7 +103,7 @@ export const ROUTE_DAYS = [
       { time: "17:00", kind: "klook", what: "Yomiuriland + Jewellumination: brinquedos e o show de luzes de Natal (~3h). Jantar no parque.", klookId: "yomiuriland", map: "Yomiuriland" },
       { time: "20:30", kind: "transp", what: "Volta ao hotel (~1h)." },
     ],
-    tip: "Pedir na recepção, até a noite do dia 13, o envio da mala grande para o hotel de Kyoto (takkyubin, ~¥2.500 por mala).",
+    tip: "Mala grande: enviar hoje da recepção direto para o hotel de Osaka, pulando Kyoto (takkyubin, ~¥4.480 acima de 160 cm). Para Kyoto vão só as malas de bordo. Na recepção: “Takkyubin, please. Send this suitcase to Travelodge Honmachi Osaka, delivery on December 17.” Fiquem com o recibo.",
   },
   {
     n: 6, date: "Seg 14/12", city: "kyoto", title: "Chegada em Kyoto: Kinkaku-ji + Nishiki + Gion", pace: "médio",
@@ -153,7 +153,7 @@ export const ROUTE_DAYS = [
       { time: "14:30", kind: "transp", what: "Ônibus ou táxi até Kiyomizu (~15 min)." },
       { time: "15:00", kind: "perna", what: "Kiyomizu-dera e as ladeiras Sannenzaka/Ninenzaka (lojinhas, matcha).", map: "Kiyomizu-dera" },
       { time: "16:45", kind: "perna", what: "Santuário Yasaka e parque Maruyama no fim da tarde.", map: "Yasaka Shrine" },
-      { time: "18:00", kind: "comida", what: "⭐ Lista da Gio: Yuu — okonomiyaki e teppanyaki em Gion, na rua Hanamikoji (~¥2.000–3.000 por pessoa). Abre às 18:00, só jantar; aceita reserva por telefone (+81 75-533-0788). Plano B famoso do TikTok, a 5 min: Gion Tanto (sem reserva, fila). Mala grande para Osaka por takkyubin.", map: "Yuu Gion Tominagacho Kyoto teppanyaki" },
+      { time: "18:00", kind: "comida", what: "⭐ Lista da Gio: Yuu — okonomiyaki e teppanyaki em Gion, na rua Hanamikoji (~¥2.000–3.000 por pessoa). Abre às 18:00, só jantar; aceita reserva por telefone (+81 75-533-0788). Plano B famoso do TikTok, a 5 min: Gion Tanto (sem reserva, fila).", map: "Yuu Gion Tominagacho Kyoto teppanyaki" },
     ],
   },
   {
@@ -173,7 +173,7 @@ export const ROUTE_DAYS = [
       { time: "12:12", kind: "transp", what: "De Omiya, 1 parada até Karasuma, e lá o Expresso Limitado das ~12:12 até Osaka-Umeda (~40 min; vagão 4 = PRiVACE, lugar marcado; confirmar o horário na reserva, que abre 03/12). Metrô até Honmachi e deixar a mala.", trains: "ky-os" },
       { time: "13:45", kind: "comida", what: "Almoço no Mercado Kuromon: vieira, espetinho de wagyu, ouriço.", map: "Kuromon Market" },
       { time: "15:00", kind: "perna", what: "🆓 Santuário Namba Yasaka: o palco em forma de cabeça de leão gigante (12 m). Grátis, até as 17:00; ~6 min a pé da estação Namba (~15 min do Kuromon).", map: "Namba Yasaka Shrine" },
-      { time: "16:00", kind: "livre", what: "Check-in e descanso." },
+      { time: "16:00", kind: "livre", what: "Check-in e descanso. 🧳 A mala grande, enviada de Tóquio, deve estar na recepção." },
       { time: "18:00", kind: "klook", what: "Iluminação no Castelo de Osaka (~1h).", klookId: "osaka-illuminage", map: "Osaka Castle Nishinomaru Garden" },
       { time: "19:30", kind: "comida", what: "⭐ Lista da Gio: Dotonbori: gyoza no Osaka Ohsho (~¥650) e takoyaki de rua (~¥650, Kukuru ou Wanaka). Depois, noite de bar — desejo dos dois.", map: "Osaka Ohsho Dotonbori" },
     ],
@@ -211,6 +211,7 @@ export const ROUTE_DAYS = [
     sleep: "Travelodge Honmachi",
     tip: "Dia de compras de eletrônicos e presentes, no fim da viagem para não carregar sacola. Levem os passaportes: acima de ¥5.000 na mesma loja e no mesmo dia, peçam tax-free. Desde 01/11/2026 paga-se o preço cheio e os 10% voltam em Narita no dia 22 — guardem as compras tax-free na mala de mão. Usem as fotos de preço tiradas em Akihabara para comparar.",
     slots: [
+      { time: "09:30", kind: "transp", what: "🧳 Se a mala grande passar de 160 cm: antes de sair, despachar na recepção (takkyubin para Narita Airport Terminal 1, voo KLM de 22/12). Confirmem o horário da coleta na véspera." },
       { time: "10:00", kind: "comida", what: "⭐ Lista da Gio: Onigiri Gorichan, café da manhã — a loja principal fica em Nakazakicho, 1 min do metrô (não no Kuromon). Abre cedo e costuma ter fila.", map: "Onigiri Gorichan Nakazaki" },
       { time: "10:45", kind: "perna", what: "Nakazakicho: casinhas antigas com cafés e brechós, a 10 min a pé de Umeda.", map: "Nakazakicho" },
       { time: "12:00", kind: "comida", what: "Almoço em Umeda (andares de restaurante das lojas de departamento)." },
@@ -228,11 +229,11 @@ export const ROUTE_DAYS = [
     from: "Travelodge Honmachi Osaka", end: "9h nine hours Narita Airport",
     sleep: "9h nine hours Narita (cápsula)",
     slots: [
-      { time: "09:00", kind: "transp", what: "Check-out e deixar a mala no hotel." },
+      { time: "09:00", kind: "transp", what: "Check-out e deixar as malas de bordo no hotel. 🧳 A mala grande acima de 160 cm já deve ter ido por takkyubin para Narita Terminal 1 (coleta até 20/12). Se for uma de até 160 cm, vai no trem." },
       { time: "09:30", kind: "klook", what: "Mirante Harukas 300 (~1h).", klookId: "harukas", map: "Abeno Harukas 300" },
       { time: "11:00", kind: "klook", what: "Torre Tsutenkaku + escorregador gigante (15 min a pé do Harukas).", klookId: "tsutenkaku", map: "Tsutenkaku" },
       { time: "12:00", kind: "comida", what: "⭐ Lista da Gio: Kushikatsu Daruma (~¥600) — aqui em Shinsekai fica a loja original, a mesma rede da de Dotonbori. Regra da casa: não molhar duas vezes no molho!", map: "Kushikatsu Daruma Shinsekai Main Store" },
-      { time: "13:30", kind: "transp", what: "Buscar a mala e metrô Midosuji até Shin-Osaka (12 min). ✅ Trem-bala NOZOMI 256 Shin-Osaka 14:15 → Tóquio 16:45 — PAGO. Carro 13, assentos 8D e 8E (lado do Monte Fuji — passa por volta das 15:55). Na Estação de Tóquio, saída Yaesu, ônibus TYO-NRT até Narita Terminal 2 (~1h10, ¥1.500).", trains: "os-nrt" },
+      { time: "13:30", kind: "transp", what: "Buscar as malas e metrô Midosuji até Shin-Osaka (12 min). ✅ Trem-bala NOZOMI 256 Shin-Osaka 14:15 → Tóquio 16:45 — PAGO. Carro 13, assentos 8D e 8E (lado do Monte Fuji — passa por volta das 15:55). Na Estação de Tóquio, saída Yaesu, ônibus TYO-NRT até Narita Terminal 2 (~1h10, ¥1.500).", trains: "os-nrt" },
       { time: "Noite", kind: "transp", what: "Check-in na cápsula 9h, no Terminal 2 de Narita." },
     ],
   },
@@ -240,6 +241,7 @@ export const ROUTE_DAYS = [
     n: 14, date: "Ter 22/12", city: "narita", title: "Volta para casa", pace: "leve",
     slots: [
       { time: "10:00", kind: "transp", what: "Check-out da cápsula (Terminal 2) e ônibus grátis até o Terminal 1: o voo da KLM sai do Terminal 1." },
+      { time: "10:30", kind: "transp", what: "🧳 Se a mala grande foi enviada: retirar no balcão da Yamato, Terminal 1 (6:30–22:30), depois do ônibus entre terminais, com o recibo." },
       { time: "13:35", kind: "transp", what: "Voo de volta saindo de Narita." },
     ],
   },
