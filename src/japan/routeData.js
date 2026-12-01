@@ -84,8 +84,10 @@ export const ROUTE_DAYS = [
       { time: "15:45", kind: "perna", what: "🌇 Mirante escondido e GRÁTIS: Caretta Shiodome, 46º andar (Sky View, 200 m), com a baía de Tóquio, Odaiba e a Rainbow Bridge. Pôr do sol às 16:29. Entrem pelo subsolo B2: é de lá que sai o elevador direto (pelo B1 é difícil achar). Aberto das 11:00 às 23:00, segundo guias.", map: "Caretta Shiodome" },
       { time: "16:50", kind: "transp", what: "A pé até Shimbashi (~5 min) e metrô Toei Asakusa até Daimon (1 parada)." },
       { time: "17:10", kind: "perna", what: "📸 Templo Zojo-ji com a Tokyo Tower ACESA atrás do telhado: a foto clássica da torre, de graça (o pátio; o salão fecha antes). Não precisa subir na torre.", map: "Zojo-ji" },
-      { time: "17:45", kind: "perna", what: "A pé até Azabudai Hills (~15 min): mercado de Natal. Se sobrar pique depois do jantar, a avenida Keyakizaka iluminada em Roppongi Hills fica a 1 parada (metrô Hibiya, Kamiyacho → Roppongi).", map: "Azabudai Hills" },
-      { time: "19:45", kind: "comida", what: "⭐ Lista da Gio — A DECIDIR: Sushi Azabu, 3º andar do Azabudai Hills Tower Plaza. Ainda não reservado. Jantar ¥9.800 ou ¥15.000 por pessoa + 1 bebida (os ¥4.800 são só o almoço de dia útil). Em 01/12 havia vaga às 17:30 e 19:45, não às 19:00. Cancelar a 3 dias ou menos cobra 100%. Plano B: jantar mais barato no próprio Azabudai Hills.", map: "Sushi Azabu Azabudai Hills" },
+      { time: "17:45", kind: "perna", what: "A pé até Azabudai Hills (~15 min): mercado de Natal.", map: "Azabudai Hills" },
+      { time: "18:45", kind: "transp", what: "Metrô Hibiya: Kamiyacho → Roppongi (1 parada, ¥178)." },
+      { time: "19:00", kind: "perna", what: "🆓 🎄 Roppongi Hills: avenida Keyakizaka iluminada (17:00–22:00, até 25/12), com a Tokyo Tower no fundo.", map: "Roppongi Hills Keyakizaka" },
+      { time: "20:00", kind: "comida", what: "Jantar: AFURI Roppongi, o lámen leve de yuzu (~¥1.000–2.000 por pessoa). Sem reserva. No sábado fica aberto até a madrugada, segundo guias.", map: "AFURI Roppongi Crossing" },
     ],
   },
   {

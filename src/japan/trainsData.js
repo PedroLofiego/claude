@@ -276,7 +276,8 @@ export const TRAIN_PLAN = [
       { time: "~09:15", from: "Tsukiji", to: "Tameike-Sanno (Hie Shrine)", line: "Metrô Hibiya + Ginza (troca em Ginza)", duration: "14 min", yen: 178, pay: "suica" },
       { time: "~10:15", from: "Tameike-Sanno", to: "Nihombashi", line: "Metrô Ginza (direto)", duration: "9 min", yen: 178, pay: "suica" },
       { time: "16:55", from: "Shimbashi", to: "Daimon", line: "Metrô Toei Asakusa (1 parada)", duration: "~2 min", yen: 180, pay: "suica" },
-      { time: "21:45", from: "Kamiyacho (Azabudai Hills)", to: "Hotel", line: "Metrô Hibiya até Kodenmacho + 5 min a pé", duration: "~25 min", yen: 210, pay: "suica" },
+      { time: "18:45", from: "Kamiyacho (Azabudai Hills)", to: "Roppongi", line: "Metrô Hibiya (1 parada)", duration: "~2 min", yen: 178, pay: "suica" },
+      { time: "21:15", from: "Roppongi", to: "Hotel", line: "Metrô Hibiya até Kodenmacho + 5 min a pé", duration: "~30 min", yen: 210, pay: "suica" },
     ],
   },
   {
