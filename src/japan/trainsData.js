@@ -67,7 +67,7 @@ export const TRAIN_LEGS = [
         train: "Expresso Limitado Hankyu, vagão PRiVACE (poltronas reservadas, mais bonito e silencioso)",
         duration: "~40 min",
         yen: 910,
-        when: "Reserva abre 03/12 (14 dias antes), sem cadastro — só e-mail, entrando como convidado (Guest). Reservem a partir de Karasuma, num Expresso Limitado (Limited Express) por volta das 10:00. Também dá para comprar no trem, em dinheiro, se sobrar lugar.",
+        when: "Reserva abre 03/12 (14 dias antes), sem cadastro — só e-mail, entrando como convidado (Guest). Reservem a partir de Karasuma, num Expresso Limitado (Limited Express) por volta das 12:12. Também dá para comprar no trem, em dinheiro, se sobrar lugar.",
         why: "Poltrona marcada no vagão 4, silencioso e com espaço para mala. Tarifa normal ¥410 (passa o Suica) + ¥500 do assento.",
         links: [{ label: "Reservar PRiVACE", url: "https://www.hankyu.co.jp/privace/en/guide/" }],
       },
@@ -184,7 +184,7 @@ export const TRAIN_EVENTS = [
     desc: "PAGO (Kintetsu, ¥1.460 os dois). Carro 4, assentos 3C e 3D. Passar o Suica na catraca (¥760 cada). Bilhete: site da Kintetsu → Review/refund/change, com data, número da reserva e e-mail da compra. Print não vale. Estação Kintetsu-Nara, não a JR Nara.",
   },
   {
-    id: "ky-os", start: "2026-12-17T10:00", end: "2026-12-17T10:45",
+    id: "ky-os", start: "2026-12-17T12:12", end: "2026-12-17T12:52",
     title: "🚃 Hankyu Kyoto → Osaka-Umeda (PRiVACE)",
     where: "Hankyu Karasuma Station, Kyoto",
     desc: "De Omiya, 1 parada até Karasuma; lá o Expresso Limitado até Osaka-Umeda (~40 min). Vagão 4 = PRiVACE, assento reservado (¥500, reservar a partir de 03/12 como Guest). Passagem ¥410 com Suica. De Umeda, metrô Midosuji 2 paradas até Honmachi.",
@@ -215,7 +215,7 @@ export const TRAIN_TICKETS = [
     map: "Kintetsu-Nara Station",
   },
   {
-    id: "ky-os", day: "Qui 17/12", time: "~10:00 → 10:45", status: "suica",
+    id: "ky-os", day: "Qui 17/12", time: "~12:12 → 12:52", status: "suica",
     name: "🚃 Hankyu Kyoto → Osaka-Umeda (trem comum, não é trem-bala)",
     detail: "Não tem bilhete para comprar: a passagem (¥410) é paga passando o Suica na catraca. É o mais barato e sai a 1 parada do hotel de Kyoto.",
     how: "Opcional: assento reservado PRiVACE (vagão 4, ¥500 por pessoa) — a reserva só abre em 03/12, no site da Hankyu como Guest. Sem PRiVACE, é só sentar em qualquer vagão.",
@@ -317,9 +317,11 @@ export const TRAIN_PLAN = [
   {
     day: 9, date: "Qui 17/12",
     rides: [
-      { time: "10:00", from: "Omiya → Karasuma", to: "Osaka-Umeda", line: "🚃 Hankyu Expresso Limitado · vagão 4 PRiVACE", duration: "~40 min", yen: 910, pay: "reservar",
+      { time: "07:54", from: "Omiya", to: "Arashiyama", line: "Hankyu (troca em Katsura)", duration: "~20 min", yen: 240, pay: "suica" },
+      { time: "11:14", from: "Arashiyama", to: "Omiya", line: "Hankyu (troca em Katsura)", duration: "20 min", yen: 240, pay: "suica" },
+      { time: "~12:12", from: "Omiya → Karasuma", to: "Osaka-Umeda", line: "🚃 Hankyu Expresso Limitado · vagão 4 PRiVACE", duration: "~40 min", yen: 910, pay: "reservar",
         note: "¥410 no Suica + ¥500 do assento PRiVACE. Reserva abre 03/12, como Guest. Sem reserva também dá (vagão comum, ¥410).", link: "https://www.hankyu.co.jp/privace/en/guide/" },
-      { time: "10:50", from: "Umeda", to: "Honmachi (hotel)", line: "Metrô Midosuji (2 paradas)", duration: "5 min", yen: 240, pay: "suica" },
+      { time: "13:00", from: "Umeda", to: "Honmachi (hotel)", line: "Metrô Midosuji (2 paradas)", duration: "5 min", yen: 240, pay: "suica" },
       { time: "17:30", from: "Honmachi", to: "Castelo de Osaka", line: "Metrô Chuo até Morinomiya", duration: "~10 min", yen: 240, pay: "suica" },
     ],
   },

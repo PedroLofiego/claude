@@ -247,7 +247,7 @@ export const SETTLED = [
 export const LOGISTICS = [
   { from: "Narita (Terminal 1)", to: "Higashi-Nihombashi (hotel)", mode: "Keisei Access Express, sem baldeação — no Suica", time: "~60 min", yen: "¥1.370", yenMid: 1370 },
   { from: "Tóquio", to: "Kyoto", mode: "✅ PAGO · NOZOMI 23 · seg 14/12, 10:12 → 12:23 · carro 14, 10D/10E", time: "2h11", yen: "¥13.770", yenMid: 13770 },
-  { from: "Kyoto (Omiya → Karasuma)", to: "Osaka-Umeda", mode: "Hankyu Expresso Limitado · qui 17/12 ~10:00 · Suica + PRiVACE opcional (reserva abre 03/12)", time: "~40 min", yen: "¥410 + ¥500", yenMid: 910 },
+  { from: "Kyoto (Omiya → Karasuma)", to: "Osaka-Umeda", mode: "Hankyu Expresso Limitado · qui 17/12 ~12:12 · Suica + PRiVACE opcional (reserva abre 03/12)", time: "~40 min", yen: "¥410 + ¥500", yenMid: 910 },
   { from: "Osaka", to: "Kobe", mode: "JR Special Rapid · sex 18/12 — no Suica", time: "~22 min", yen: "¥420", yenMid: 420 },
   { from: "Shin-Osaka", to: "Tóquio", mode: "✅ PAGO · NOZOMI 256 · seg 21/12, 14:15 → 16:45 · carro 13, 8D/8E", time: "2h30", yen: "¥14.320", yenMid: 14320 },
   { from: "Estação de Tóquio (Yaesu)", to: "Narita Terminal 2 (cápsula)", mode: "Ônibus TYO-NRT · seg 21/12 ~17:00 — paga no guichê", time: "~1h10", yen: "¥1.500", yenMid: 1500 },
