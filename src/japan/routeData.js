@@ -167,7 +167,7 @@ export const ROUTE_DAYS = [
       { time: "11:14", kind: "transp", what: "Hankyu: Arashiyama 11:14 → Omiya 11:34 (¥240). Pegar as mochilas no hotel. Se perderem, o seguinte é 11:27." },
       { time: "12:12", kind: "transp", what: "De Omiya, 1 parada até Karasuma, e lá o Expresso Limitado das ~12:12 até Osaka-Umeda (~40 min; vagão 4 = PRiVACE, lugar marcado; confirmar o horário na reserva, que abre 03/12). Metrô até Honmachi e deixar a mala.", trains: "ky-os" },
       { time: "13:45", kind: "comida", what: "Almoço no Mercado Kuromon: vieira, espetinho de wagyu, ouriço.", map: "Kuromon Market" },
-      { time: "15:00", kind: "perna", what: "Opcional, se sobrar pique: Den Den Town (games e anime), a 5 min do Kuromon. Dá para voltar em outro dia.", map: "Den Den Town" },
+      { time: "15:00", kind: "perna", what: "🆓 Santuário Namba Yasaka: o palco em forma de cabeça de leão gigante (12 m). Grátis, até as 17:00; ~6 min a pé da estação Namba (~15 min do Kuromon).", map: "Namba Yasaka Shrine" },
       { time: "16:00", kind: "livre", what: "Check-in e descanso." },
       { time: "18:00", kind: "klook", what: "Iluminação no Castelo de Osaka (~1h).", klookId: "osaka-illuminage", map: "Osaka Castle Nishinomaru Garden" },
       { time: "19:30", kind: "comida", what: "⭐ Lista da Gio: Dotonbori: gyoza no Osaka Ohsho (~¥650) e takoyaki de rua (~¥650, Kukuru ou Wanaka). Depois, noite de bar — desejo dos dois.", map: "Osaka Ohsho Dotonbori" },
