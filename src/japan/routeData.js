@@ -69,13 +69,15 @@ export const ROUTE_DAYS = [
     ],
   },
   {
-    n: 4, date: "Sáb 12/12", city: "toquio", title: "Tsukiji + Ginza + mirante de Shiodome + Zojo-ji", pace: "médio",
+    n: 4, date: "Sáb 12/12", city: "toquio", title: "Tsukiji + Hie Shrine + Ginza + mirante de Shiodome + Zojo-ji", pace: "médio",
     from: "Comfort Hotel Tokyo Higashi Nihombashi", end: "Comfort Hotel Tokyo Higashi Nihombashi",
     sleep: "Comfort Hotel Higashi Nihombashi",
     slots: [
       { time: "08:30", kind: "comida", what: "Café da manhã no Mercado de Tsukiji por conta própria: omelete tamagoyaki, sushi, ostras.", map: "Tsukiji Outer Market" },
-      { time: "10:30", kind: "perna", what: "Jardim Hama-rikyu (15 min a pé), com casa de chá no lago. Opcional.", map: "Hamarikyu Gardens" },
-      { time: "11:30", kind: "comida", what: "⭐ Lista da Gio: Yoshino Sushi Honten — sushi tradicional desde 1879, em Nihonbashi (perto do hotel). Almoço: curso de nigiri ~¥3.850 (a Gio viu ¥2.500, preço antigo). RESERVAR (TableEX, 2–4 semanas antes). Só dinheiro no almoço. Do Hama-rikyu: metrô Toei Asakusa até Nihombashi (~15 min).", map: "Yoshino Sushi Honten Nihonbashi" },
+      { time: "09:42", kind: "transp", what: "Metrô Tsukiji 9:42 → Tameike-Sanno 9:56 (linha Hibiya, troca em Ginza para a linha Ginza; ¥178). Saída 7, 3 min a pé." },
+      { time: "10:00", kind: "perna", what: "⛩️ 🆓 Hie Shrine (Sanno): a escadaria de portões vermelhos no meio dos prédios (~45 min). Grátis, aberto das 6:00 às 17:00, segundo guias. É a parada para cortar se quiserem um dia mais leve.", map: "Hie Shrine Akasaka" },
+      { time: "11:00", kind: "transp", what: "Metrô Ginza direto: Tameike-Sanno 11:00 → Nihombashi 11:09 (¥178)." },
+      { time: "11:30", kind: "comida", what: "⭐ Lista da Gio: Yoshino Sushi Honten — sushi tradicional desde 1879, em Nihonbashi (perto do hotel). Almoço: curso de nigiri ~¥3.850 (a Gio viu ¥2.500, preço antigo). RESERVAR (TableEX, 2–4 semanas antes). Só dinheiro no almoço.", map: "Yoshino Sushi Honten Nihonbashi" },
       { time: "13:00", kind: "perna", what: "Ginza: no sábado a avenida Chuo-dori fecha para carros à tarde. Itoya (papelaria), Uniqlo e o depachika (andar de comida) do Mitsukoshi.", map: "Ginza Chuo-dori" },
       { time: "15:20", kind: "transp", what: "A pé de Ginza até Shiodome (~15 min)." },
       { time: "15:45", kind: "perna", what: "🌇 Mirante escondido e GRÁTIS: Caretta Shiodome, 46º andar (Sky View, 200 m), com a baía de Tóquio, Odaiba e a Rainbow Bridge. Pôr do sol às 16:29. Entrem pelo subsolo B2: é de lá que sai o elevador direto (pelo B1 é difícil achar). Aberto das 11:00 às 23:00, segundo guias.", map: "Caretta Shiodome" },
