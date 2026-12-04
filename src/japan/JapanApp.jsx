@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import { KyotoTrips, RouteView, TicketsView } from "./RouteView.jsx";
 import TrainsView from "./TrainsView.jsx";
+import TaxFreeView from "./TaxFreeView.jsx";
 import { KLOOK_ITEMS } from "./klookData.js";
 import { ROUTE_DAYS } from "./routeData.js";
 import { JAPAN_POIS, POI_CATEGORIES } from "./japanData.js";
@@ -39,11 +40,12 @@ const SECTIONS = [
     ] },
   { id: "organizar", label: "Organizar", icon: ListChecks,
     title: "Organizar a viagem",
-    desc: "O que falta resolver antes de embarcar, hotéis e deslocamentos.",
+    desc: "O que falta resolver antes de embarcar, hotéis, deslocamentos e como funciona o reembolso do tax-free.",
     subs: [
       { id: "checklist", label: "O que falta", icon: ListChecks },
       { id: "hoteis", label: "Hotéis", icon: BedDouble },
       { id: "transporte", label: "Transporte", icon: Train },
+      { id: "taxfree", label: "Tax-free", icon: Wallet },
       { id: "dicas", label: "Dicas", icon: HelpCircle },
       { id: "perfis", label: "Quem quer o quê", icon: Users },
     ] },
@@ -275,6 +277,7 @@ export default function JapanApp() {
           )}
           {route.section === "organizar" && route.sub === "hoteis" && <Lodging />}
           {route.section === "organizar" && route.sub === "transporte" && <Transport />}
+          {route.section === "organizar" && route.sub === "taxfree" && <TaxFreeView Box={Box} />}
           {route.section === "organizar" && route.sub === "dicas" && <Tips />}
           {route.section === "organizar" && route.sub === "perfis" && <Profiles />}
           {route.section === "plano" && (
