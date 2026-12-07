@@ -54,14 +54,14 @@ export const KLOOK_ITEMS = [
   // ================= 2ª RODADA (29/10) — novas opções, todas no carrinho com 2 ingressos =================
   // ---------------- TÓQUIO ----------------
   {
-    id: "samurai-tokyo", city: "toquio", status: "opcional",
+    id: "samurai-tokyo", city: "toquio", status: "opcional", priceBRL: 195,
     howTo: "Opcional: decidir no dia. Se forem, comprem na bilheteria (~¥3.000 por pessoa). Plano B no roteiro: mirante grátis do Centro de Turismo de Asakusa.",
     day: "Qui 10/12", dateISO: "2026-12-10", time: "13:30", duration: "~1h",
     name: "Museu Samurai & Ninja com experiência",
     pkg: "Ingresso + aula de espada e arremesso de shuriken",
     why: "Um guia conta a história dos samurais, mostra armaduras de verdade e vocês treinam com espada e estrela ninja. Barato e divertido.",
     fits: "Em Asakusa, depois do Senso-ji, de Kappabashi e do almoço.",
-    priceBRL: 211, rating: "4.7", reviews: "601 avaliações",
+    rating: "4.7", reviews: "601 avaliações",
     place: "Asakusa (Taito)", lat: 35.7105, lng: 139.7949,
     otherTimes: "De 15 em 15 min, das 9:15 às 17:30",
     cancel: "Cancelamento grátis até 24h antes",

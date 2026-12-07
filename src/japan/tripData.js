@@ -532,6 +532,7 @@ export const BUDGET_CAP = 42000;
 const TICKETS_PAID_USD = klookPaidUSD(KLOOK_ITEMS);
 const TICKETS_PAID_BRL = Math.round(TICKETS_PAID_USD * KLOOK_USD_BRL * (1 + KLOOK_IOF));
 const TICKETS_OPEN = KLOOK_ITEMS.filter((i) => i.status !== "pago");
+const TICKETS_PAID_N = KLOOK_ITEMS.filter((i) => i.status === "pago" && i.paidUSD > 0).length;
 const TICKETS_OPEN_BRL = TICKETS_OPEN.reduce((s, i) => s + (i.priceBRL || 0), 0);
 const usd = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 // Trens/metrô/ônibus pagos com Suica (do plano dia a dia), sem o ônibus de Narita, que tem linha própria. +20% de folga.
@@ -544,13 +545,16 @@ export const BUDGET_LINES = [
   { id: "b-kyoto", label: "MYSTAYS Kyoto Shijo (3 noites, 2 pessoas)", brl: 653, group: "hospedagem", status: "pago" },
   { id: "b-osaka", label: "Travelodge Honmachi Osaka (4 noites, 2 pessoas)", brl: 1118, sub: "¥33.150 — reservado; a Booking cobra no cartão automaticamente antes da estadia (cancelamento grátis até 14/12). Taxa de hospedagem de Osaka: provavelmente isenta (diária por pessoa abaixo de ¥5.000)", group: "hospedagem", status: "estimado" },
   { id: "b-narita", label: "Cápsula 9h Narita (1 noite, 2 pessoas)", brl: 427, sub: "¥12.728, pré-pago", group: "hospedagem", status: "pago" },
-  { id: "b-ingressos-pagos", label: "Ingressos pagos na Klook (11 reservas, 2 pessoas)", brl: TICKETS_PAID_BRL, sub: `US$ ${usd(TICKETS_PAID_USD)} · cotação ~R$ ${KLOOK_USD_BRL.toLocaleString("pt-BR")} + IOF 3,5% — o valor exato vem na fatura do cartão`, group: "passeios", status: "pago" },
-  { id: "b-ingressos-faltam", label: `Ingressos que faltam (${TICKETS_OPEN.length}: ${TICKETS_OPEN.map((i) => i.name.split(" — ")[0]).join(", ")})`, brl: TICKETS_OPEN_BRL, sub: "Estimado pelo preço da Klook — uns no carrinho, outros esperando a venda abrir", group: "passeios", status: "aberto" },
+  { id: "b-ingressos-pagos", label: `Ingressos pagos na Klook (${TICKETS_PAID_N} passeios, 2 pessoas)`, brl: TICKETS_PAID_BRL, sub: `US$ ${usd(TICKETS_PAID_USD)} · cotação ~R$ ${KLOOK_USD_BRL.toLocaleString("pt-BR")} + IOF 3,5% — o valor exato vem na fatura do cartão`, group: "passeios", status: "pago" },
+  { id: "b-ingressos-faltam", label: `Ingressos opcionais, na bilheteria (${TICKETS_OPEN.length}: ${TICKETS_OPEN.map((i) => i.name.split(" — ")[0]).join(", ")})`, brl: TICKETS_OPEN_BRL, sub: "Museu Samurai (~¥3.000 por pessoa, se forem) e teleférico de Kobe — os dois pagos na hora", group: "passeios", status: "aberto" },
   { id: "b-trens", label: "Trens-bala Tóquio → Kyoto e Shin-Osaka → Tóquio (smartEX)", brl: 1894, sub: "Pago em 16/11: ¥27.540 + ¥28.640 = ¥56.180 os dois (com IOF de 3,5%)", group: "transporte", status: "pago" },
   { id: "b-aoniyoshi", label: "Aoniyoshi Nara → Kyoto, 2 assentos (Kintetsu)", brl: 51, sub: "Pago em 30/11: ¥1.460 os dois — em reais é estimado; o valor exato vem na fatura", group: "transporte", status: "pago" },
-  { id: "b-trens-resto", label: "Tarifa Nara → Kyoto + Hankyu Kyoto → Osaka (PRiVACE) + ônibus Tóquio → Narita", brl: 104, sub: "¥760 + ¥910 + ¥1.500 = ¥3.170 por pessoa", perPerson: true, group: "transporte", status: "estimado" },
+  { id: "b-trens-resto", label: "Tarifa do Aoniyoshi Nara → Kyoto, ônibus Tóquio → Narita e PRiVACE (se reservado)", brl: 90, sub: "¥760 + ¥1.500 + ¥500 = ¥2.760 por pessoa", perPerson: true, group: "transporte", status: "estimado" },
+  { id: "b-taxi-kobe", label: "Táxis da iluminação de Kobe (18/12, ida e volta, dividido)", brl: 195, sub: "~¥3.000 cada trecho entre a estação Sanda e o parque, ~¥6.000 no total (estimado)", group: "transporte", status: "estimado" },
+  { id: "b-entradas", label: "Entradas pagas na hora (templos e museus)", brl: 81, sub: "Kinkaku-ji ¥500 + Byodo-in ¥700 + Todai-ji ¥800 + Adashino ¥500 = ¥2.500 por pessoa", perPerson: true, group: "passeios", status: "estimado" },
   { id: "b-local", label: "Metrô, trens locais e ônibus no Suica (14 dias)", brl: LOCAL_BRL, sub: `≈ ¥${LOCAL_YEN.toLocaleString("pt-BR")} por pessoa pelo plano de trens, dia a dia, + 20% de folga (inclui Narita → hotel, Kobe, Universal e o bate-volta)`, perPerson: true, group: "transporte", status: "estimado" },
-  { id: "b-malas", label: "Envio da mala grande (takkyubin): Tóquio → Osaka e Osaka → Narita", brl: 336, sub: "~¥4.480 + ~¥4.480 + ¥660 do aeroporto (o 2º trecho é estimado; até 160 cm a volta é no trem e cai para ~R$ 110)", group: "transporte", status: "estimado" },
+  { id: "b-malas", label: "Envio da mala grande (takkyubin): Tóquio → Osaka e Osaka → Narita", brl: 313, sub: "~¥4.480 + ~¥4.480 + ¥660 do aeroporto = ~¥9.620 (o 2º trecho é estimado; se a mala tiver até 160 cm e for no trem, cai para ~R$ 146)", group: "transporte", status: "estimado" },
+  { id: "b-esim", label: "eSIM de internet (2 pessoas)", brl: 120, sub: "Estimativa: ~R$ 60 por pessoa para 14 dias. Trocar pelo valor real da compra", group: "diario", status: "estimado" },
   { id: "b-diario", label: "Alimentação e gastos diários", brl: 3900, sub: "R$ 300 por pessoa por dia × 13 dias", perPerson: true, group: "diario", status: "estimado" },
 ];
 

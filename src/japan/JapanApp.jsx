@@ -593,7 +593,7 @@ function BudgetSummary({ B }) {
             : <>Estouro de <strong className="tabular-nums">{formatBRL(-B.slack)}</strong> sobre o teto de {formatBRL(B.cap)}.</>}
         </p>
         <p className="mt-1.5 text-xs text-slate-400">
-          Os ingressos pagos já entram em “Já pago” (a Klook cobra em dólar: convertido com IOF; o valor exato vem na fatura). “Faltam” são os que estão no carrinho ou esperando a venda abrir.
+          Os ingressos pagos já entram em “Já pago” (a Klook cobra em dólar: convertido com IOF; o valor exato vem na fatura). “Faltam” são os opcionais pagos na bilheteria (Museu Samurai e teleférico de Kobe).
           Todos os valores são para as {B.people} pessoas.
         </p>
       </div>

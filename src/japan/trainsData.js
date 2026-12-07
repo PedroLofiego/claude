@@ -243,6 +243,7 @@ export const TRAIN_PAY = {
   pago: { label: "Pago ✓", cls: "bg-emerald-500/25 text-emerald-100 border-emerald-400/50" },
   voucher: { label: "No voucher", cls: "bg-emerald-500/20 text-emerald-100 border-emerald-400/40" },
   gratis: { label: "Grátis", cls: "bg-white/10 text-slate-200 border-white/20" },
+  taxi: { label: "Táxi (dividido)", cls: "bg-amber-500/15 text-amber-100 border-amber-400/30" },
 };
 
 export const TRAIN_PLAN = [
@@ -340,8 +341,8 @@ export const TRAIN_PLAN = [
       { time: "09:30", from: "Osaka (Umeda)", to: "Sannomiya (Kobe)", line: "JR Special Rapid", duration: "~22 min", yen: 420, pay: "suica" },
       { time: "10:00", from: "Sannomiya", to: "Shin-Kobe", line: "Metrô Seishin-Yamate (1 parada)", duration: "2 min", yen: 210, pay: "suica" },
       { time: "15:50", from: "Shin-Kobe", to: "Shintetsu-Sanda", line: "Hokushin Kyuko até Tanigami + Shintetsu até Sanda", duration: "~45 min", yen: 1000, pay: "suica", note: "Valor aproximado. Não existe ônibus noturno: o último ônibus do parque sai às 15:54." },
-      { time: "16:45", from: "Sanda", to: "Kobe Illuminage", line: "Táxi (~15–20 min)", duration: "~20 min", yen: 3000, pay: "suica", note: "Táxi ~¥3.000 estimado, em dinheiro ou cartão. Nome para o taxista: 神戸フルーツ・フラワーパーク大沢." },
-      { time: "19:30", from: "Kobe Illuminage", to: "JR Sanda", line: "Táxi (peçam na bilheteria ou no hotel do parque, 078-954-1000, ou app GO)", duration: "~20 min", yen: 3000, pay: "suica", note: "Táxi ~¥3.000 estimado." },
+      { time: "16:45", from: "Sanda", to: "Kobe Illuminage", line: "Táxi (~15–20 min)", duration: "~20 min", yen: 3000, pay: "taxi", note: "Táxi ~¥3.000 estimado, em dinheiro ou cartão. Nome para o taxista: 神戸フルーツ・フラワーパーク大沢." },
+      { time: "19:30", from: "Kobe Illuminage", to: "JR Sanda", line: "Táxi (peçam na bilheteria ou no hotel do parque, 078-954-1000, ou app GO)", duration: "~20 min", yen: 3000, pay: "taxi", note: "Táxi ~¥3.000 estimado." },
       { time: "20:00", from: "JR Sanda", to: "Osaka", line: "JR linha Takarazuka (Rapid), direto", duration: "~45 min", yen: 820, pay: "suica", note: "Valor aproximado. De Osaka, metrô Midosuji até Honmachi." },
     ],
   },
