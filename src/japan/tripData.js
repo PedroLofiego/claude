@@ -582,7 +582,7 @@ export const TRIP_RULES = [
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
   { id: "c-vjw", label: "HOJE: preencher o Visit Japan Web (imigração e alfândega) e salvar o QR de cada um no celular — agiliza a chegada em Narita" },
-  { id: "c-klook-resto2", label: "Pagar o que ficou no carrinho da Klook: Museu Samurai (10/12) e aula de matcha (20/12, agora às 18:00)" },
+  { id: "c-klook-resto2", label: "Museu Samurai (10/12): não pago — comprar no app da Klook ou na bilheteria. (A aula de matcha foi cancelada.)" },
   { id: "c-usj-imprimir", label: "Imprimir os 2 ingressos de entrada da Universal (Studio Pass) antes da viagem: o ingresso pede impressão e não aceita foto nem print" },
   { id: "c-bic", label: "Pegar um cupom novo da Bic Camera na Klook (grátis): o guardado venceu em 31/10" },
   { id: "c-yomiuri-tatuagem", label: "Confirmar com o Yomiuriland a regra de tatuagem (13/12): o ingresso diz que não entra; a regra conhecida é a da piscina" },
