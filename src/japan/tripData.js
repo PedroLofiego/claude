@@ -585,7 +585,7 @@ export const TRIP_RULES = [
 
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
-  { id: "c-voo-atraso", label: "VOO DE IDA ATRASOU (07/12): sai de Salvador às 20:55 e chega em Paris 10:35 — a conexão para Amsterdã (11:40) ficou com 1h05. Conferir no app KLM se os voos seguintes continuam confirmados; em Paris, seguir direto as placas Correspondances" },
+  { id: "c-voo-atraso", label: "VOO DE IDA ATRASOU (07/12): sai de Salvador às 20:55 e chega em Paris 10:35 — a conexão para Amsterdã (11:40) ficou com 1h05. Voos seguintes CONFIRMADOS no app KLM (07/12); em Paris, seguir direto as placas Correspondances" },
   { id: "c-vjw", label: "HOJE: preencher o Visit Japan Web (imigração e alfândega) e salvar o QR de cada um no celular — agiliza a chegada em Narita" },
   { id: "c-usj-imprimir", label: "Imprimir os 2 ingressos de entrada da Universal (Studio Pass) antes da viagem: o ingresso pede impressão e não aceita foto nem print" },
   { id: "c-bic", label: "Pegar um cupom novo da Bic Camera na Klook (grátis): o guardado venceu em 31/10" },
