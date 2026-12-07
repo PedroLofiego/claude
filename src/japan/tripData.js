@@ -57,6 +57,7 @@ export const STAYS = [
     city: "toquio",
     status: "confirmada",
     name: "Comfort Hotel Tokyo Higashi Nihombashi",
+    nameJp: "コンフォートホテル東京東日本橋",
     checkIn: "09/12",
     checkOut: "14/12",
     nights: 5,
@@ -78,6 +79,7 @@ export const STAYS = [
     city: "kyoto",
     status: "confirmada",
     name: "HOTEL MYSTAYS Kyoto Shijo",
+    nameJp: "ホテルマイステイズ京都四条",
     checkIn: "14/12",
     checkOut: "17/12",
     nights: 3,
@@ -102,6 +104,7 @@ export const STAYS = [
     city: "osaka",
     status: "confirmada",
     name: "Travelodge Honmachi Osaka",
+    nameJp: "トラベロッジ本町大阪",
     checkIn: "17/12",
     checkOut: "21/12",
     nights: 4,
@@ -126,6 +129,7 @@ export const STAYS = [
     city: "narita",
     status: "confirmada",
     name: "9h nine hours Narita Airport",
+    nameJp: "ナインアワーズ成田空港",
     checkIn: "21/12",
     checkOut: "22/12 (10:00)",
     nights: 1,
@@ -550,8 +554,34 @@ export const BUDGET_LINES = [
   { id: "b-diario", label: "Alimentação e gastos diários", brl: 3900, sub: "R$ 300 por pessoa por dia × 13 dias", perPerson: true, group: "diario", status: "estimado" },
 ];
 
+// ===== EMERGÊNCIA (aparece no início, nas dicas e no PDF offline) =====
+export const EMERGENCY = [
+  { label: "Polícia", value: "110", tel: "110" },
+  { label: "Ambulância e bombeiros", value: "119", tel: "119" },
+  { label: "Japan Visitor Hotline (24h, inglês)", value: "050-3816-2787", tel: "+815038162787" },
+  { label: "Plantão consular do Brasil em Tóquio (ligação ou WhatsApp)", value: "+81 90-6949-5328", tel: "+819069495328" },
+  { label: "Consulado-Geral do Brasil em Tóquio (seg–sex 9:00–16:30)", value: "+81 3-5488-5665", tel: "+81354885665" },
+  { label: "Plantão do Itamaraty no Brasil", value: "+55 61 98260-0610", tel: "+5561982600610" },
+  { label: "Comfort Hotel Tóquio", value: "+81 3-5645-3311", tel: "+81356453311" },
+  { label: "MYSTAYS Kyoto Shijo", value: "+81 75-283-3939", tel: "+81752833939" },
+  { label: "Travelodge Honmachi Osaka", value: "+81 6-4963-2196", tel: "+81649632196" },
+  { label: "9h nine hours Narita", value: "050-1807-3506", tel: "+815018073506" },
+];
+
+// Regras rápidas da viagem (início e PDF offline)
+export const TRIP_RULES = [
+  "Passaporte sempre com vocês: tax-free, Yomiuriland e hotel pedem.",
+  "Suica: recarreguem em qualquer máquina de estação, em dinheiro. Deixem ¥2.000+ de saldo.",
+  "Dinheiro: caixas 7-Eleven (Seven Bank) aceitam cartão estrangeiro. Yoshino, Udon Shin e barracas só aceitam dinheiro.",
+  "Trens-bala: QR no app smartEX (My Trips). Aoniyoshi: bilhete no site da Kintetsu, com internet.",
+  "Universal (19/12): Studio Pass IMPRESSO. Demais ingressos: arquivo Ingressos-Japao.pdf.",
+  "Tax-free: compras à mão no quiosque da alfândega em Narita, ANTES do check-in (22/12).",
+  "Lixo: quase não há lixeiras na rua; levem um saquinho.",
+];
+
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
+  { id: "c-vjw", label: "HOJE: preencher o Visit Japan Web (imigração e alfândega) e salvar o QR de cada um no celular — agiliza a chegada em Narita" },
   { id: "c-klook-resto2", label: "Pagar o que ficou no carrinho da Klook: Museu Samurai (10/12) e aula de matcha (20/12, agora às 18:00)" },
   { id: "c-usj-imprimir", label: "Imprimir os 2 ingressos de entrada da Universal (Studio Pass) antes da viagem: o ingresso pede impressão e não aceita foto nem print" },
   { id: "c-bic", label: "Pegar um cupom novo da Bic Camera na Klook (grátis): o guardado venceu em 31/10" },

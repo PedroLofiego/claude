@@ -264,7 +264,7 @@ function ExportCard() {
 }
 
 // Data de cada dia da rota (2026) para o botão "Hoje".
-function todayDayN() {
+export function todayDayN() {
   const now = new Date();
   const iso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   const d = ROUTE_DAYS.find((x) => {

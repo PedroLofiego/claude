@@ -76,7 +76,7 @@ export const KLOOK_ITEMS = [
   // ---------------- OSAKA / KOBE ----------------
   {
     id: "kobe-ropeway", city: "osaka", status: "sem-venda",
-    howTo: "Venda de dezembro ainda não abriu na Klook — comprar no fim de novembro ou na bilheteria, sem fila.",
+    howTo: "Não comprado: comprem na bilheteria do teleférico, perto da estação Shin-Kobe (dia útil costuma não ter fila).",
     day: "Sex 18/12", dateISO: "2026-12-18", time: "10:30 (sugestão)", duration: "~2h",
     name: "Teleférico de Kobe + Jardim de Ervas Nunobiki",
     pkg: "Teleférico ida e volta + entrada no jardim",
@@ -187,7 +187,7 @@ export const KLOOK_ITEMS = [
     name: "Kobe Illuminage — iluminação de Natal",
     pkg: "Ingresso adulto",
     why: "Parque inteiro coberto de luzes em Kobe. Cobre as “iluminações de Natal” do Pedro e fecha o dia de Kobe.",
-    fits: "Fecha o dia de Kobe (18). O parque fica no norte de Kobe: ônibus de Sannomiya (~45 min), horário no voucher. Aberto 17:00–22:00.",
+    fits: "Fecha o dia de Kobe (18). O parque fica no campo, ao norte: trem até Sanda + táxi (o último ônibus sai às 15:54). Aberto 17:00–22:00.",
     priceBRL: 135, rating: null, reviews: "Evento de dezembro, ainda sem notas",
     place: "Kobe (endereço e ônibus no voucher)", lat: 34.6901, lng: 135.1955,
     otherTimes: "Todo dia às 17:30",

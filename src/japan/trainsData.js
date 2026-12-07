@@ -249,7 +249,7 @@ export const TRAIN_PLAN = [
   {
     day: 1, date: "Qua 09/12",
     rides: [
-      { time: "~12:50", from: "Aeroporto de Narita, Terminal 1", to: "Higashi-Nihombashi (hotel)", line: "Keisei Access Express (direto, sem baldeação)", duration: "~60 min", yen: 1370, pay: "suica",
+      { time: "~12:50", from: "Aeroporto de Narita, Terminal 1", to: "Higashi-Nihombashi (hotel)", line: "Keisei Access Express para 羽田空港 (Haneda) ou 西馬込 (Nishi-magome) — direto. Não o que vai para Keisei Ueno", duration: "~60 min", yen: 1290, pay: "suica",
         note: "O KLM pousa no Terminal 1: a estação fica no subsolo. Antes da catraca, comprem o Welcome Suica na máquina (ou usem o Suica do iPhone). Se a recarga pelo cartão falhar, dá para pôr dinheiro em qualquer máquina de estação." },
     ],
   },
@@ -284,7 +284,8 @@ export const TRAIN_PLAN = [
     day: 5, date: "Dom 13/12",
     rides: [
       { time: "10:30", from: "Hotel", to: "Shimokitazawa", line: "Metrô até Shinjuku + linha Odakyu", duration: "~40 min", yen: 400, pay: "suica" },
-      { time: "15:45", from: "Shinjuku", to: "Keio-Yomiuri-Land", line: "Linha Keio + gôndola do parque até a entrada", duration: "~40 min", yen: 310, pay: "suica" },
+      { time: "12:30", from: "Shimokitazawa", to: "Shinjuku (Udon Shin)", line: "Linha Odakyu até Shinjuku + 10 min a pé", duration: "~20 min", yen: 170, pay: "suica" },
+      { time: "15:45", from: "Shinjuku", to: "Keio-Yomiuri-Land", line: "Keio, plataforma Keio New Line, trem para Hashimoto (direto) — ou expresso com troca em Chofu; depois a gôndola", duration: "~35 min", yen: 320, pay: "suica" },
       { time: "20:30", from: "Keio-Yomiuri-Land", to: "Hotel", line: "Linha Keio até Shinjuku + metrô Toei Shinjuku até Bakuro-Yokoyama", duration: "~1h", yen: 600, pay: "suica" },
     ],
   },
@@ -295,7 +296,9 @@ export const TRAIN_PLAN = [
       { time: "10:12", from: "Tóquio", to: "Kyoto", line: "🚄 Shinkansen NOZOMI 23 (N700S) · carro 14, assentos 10D e 10E", duration: "2h11", yen: 13770, pay: "pago",
         note: "Comprado em 16/11 no smartEX: ¥27.540 os dois (tarifa normal; o desconto tinha esgotado). Pode trocar de horário de graça até a partida. Embarque com QR Ticket: smartEX → My Trips → um QR por pessoa na catraca." },
       { time: "12:30", from: "Estação de Kyoto", to: "Hotel (Shijo-Omiya)", line: "Ônibus 206 ou 26, ou táxi (~¥1.500)", duration: "~20 min", yen: 230, pay: "suica" },
-      { time: "13:30", from: "Shijo-Omiya", to: "Kinkaku-ji", line: "Ônibus 205 (ou 12)", duration: "~30 min", yen: 230, pay: "suica" },
+      { time: "13:30", from: "Shijo-Horikawa (8 min a pé do hotel)", to: "Kinkakuji-michi", line: "Ônibus 12 (não há direto do ponto Shijo-Omiya)", duration: "~30 min", yen: 230, pay: "suica" },
+      { time: "15:15", from: "Kinkakuji-michi", to: "Shijo-Kawaramachi (Nishiki)", line: "Ônibus 12 ou 205", duration: "~40 min", yen: 230, pay: "suica" },
+      { time: "21:00", from: "Kyoto-Kawaramachi", to: "Omiya (hotel)", line: "Hankyu (2 paradas)", duration: "~5 min", yen: 170, pay: "suica" },
     ],
   },
   {
@@ -322,10 +325,13 @@ export const TRAIN_PLAN = [
     rides: [
       { time: "07:54", from: "Omiya", to: "Arashiyama", line: "Hankyu (troca em Katsura)", duration: "~20 min", yen: 240, pay: "suica" },
       { time: "11:14", from: "Arashiyama", to: "Omiya", line: "Hankyu (troca em Katsura)", duration: "20 min", yen: 240, pay: "suica" },
-      { time: "~12:12", from: "Omiya → Karasuma", to: "Osaka-Umeda", line: "🚃 Hankyu Expresso Limitado · vagão 4 PRiVACE", duration: "~40 min", yen: 910, pay: "reservar",
-        note: "¥410 no Suica + ¥500 do assento PRiVACE. Reserva abre 03/12, como Guest. Sem reserva também dá (vagão comum, ¥410).", link: "https://www.hankyu.co.jp/privace/en/guide/" },
+      { time: "12:12", from: "Omiya → Karasuma", to: "Osaka-Umeda", line: "🚃 Hankyu Expresso Limitado (特急) 12:12 → 12:52", duration: "40 min", yen: 410, pay: "suica",
+        note: "Se reservaram o PRiVACE (+¥500), vale o horário e o vagão 4 da reserva. Sem reserva: qualquer vagão comum, só o Suica.", link: "https://www.hankyu.co.jp/privace/en/guide/" },
+      { time: "13:30", from: "Sakaisuji-Hommachi", to: "Nippombashi (Kuromon)", line: "Metrô Sakaisuji (2 paradas)", duration: "~5 min", yen: 240, pay: "suica" },
+      { time: "15:40", from: "Namba", to: "Honmachi (hotel)", line: "Metrô Midosuji (3 paradas)", duration: "~6 min", yen: 240, pay: "suica" },
       { time: "13:00", from: "Umeda", to: "Honmachi (hotel)", line: "Metrô Midosuji (2 paradas)", duration: "5 min", yen: 240, pay: "suica" },
-      { time: "17:30", from: "Honmachi", to: "Castelo de Osaka", line: "Metrô Chuo até Morinomiya", duration: "~10 min", yen: 240, pay: "suica" },
+      { time: "17:30", from: "Honmachi", to: "Morinomiya (Castelo de Osaka)", line: "Metrô Chuo + ~10 min a pé até o portão Otemon", duration: "~20 min", yen: 240, pay: "suica" },
+      { time: "19:15", from: "Morinomiya", to: "Shinsaibashi (Dotonbori)", line: "Metrô Nagahori Tsurumi-ryokuchi (direto) + 10 min a pé", duration: "~8 min", yen: 240, pay: "suica" },
     ],
   },
   {
@@ -333,8 +339,10 @@ export const TRAIN_PLAN = [
     rides: [
       { time: "09:30", from: "Osaka (Umeda)", to: "Sannomiya (Kobe)", line: "JR Special Rapid", duration: "~22 min", yen: 420, pay: "suica" },
       { time: "10:00", from: "Sannomiya", to: "Shin-Kobe", line: "Metrô Seishin-Yamate (1 parada)", duration: "2 min", yen: 210, pay: "suica" },
-      { time: "16:15", from: "Sannomiya", to: "Kobe Illuminage", line: "Ônibus do evento (horário no voucher)", duration: "~45 min", yen: 0, pay: "voucher" },
-      { time: "19:30", from: "Kobe", to: "Osaka", line: "Ônibus de volta + JR Special Rapid", duration: "~1h15", yen: 420, pay: "suica" },
+      { time: "15:50", from: "Shin-Kobe", to: "Shintetsu-Sanda", line: "Hokushin Kyuko até Tanigami + Shintetsu até Sanda", duration: "~45 min", yen: 1000, pay: "suica", note: "Valor aproximado. Não existe ônibus noturno: o último ônibus do parque sai às 15:54." },
+      { time: "16:45", from: "Sanda", to: "Kobe Illuminage", line: "Táxi (~15–20 min)", duration: "~20 min", yen: 3000, pay: "suica", note: "Táxi ~¥3.000 estimado, em dinheiro ou cartão. Nome para o taxista: 神戸フルーツ・フラワーパーク大沢." },
+      { time: "19:30", from: "Kobe Illuminage", to: "JR Sanda", line: "Táxi (peçam na bilheteria ou no hotel do parque, 078-954-1000, ou app GO)", duration: "~20 min", yen: 3000, pay: "suica", note: "Táxi ~¥3.000 estimado." },
+      { time: "20:00", from: "JR Sanda", to: "Osaka", line: "JR linha Takarazuka (Rapid), direto", duration: "~45 min", yen: 820, pay: "suica", note: "Valor aproximado. De Osaka, metrô Midosuji até Honmachi." },
     ],
   },
   {
@@ -357,7 +365,7 @@ export const TRAIN_PLAN = [
       { time: "13:35", from: "Honmachi (buscar a mala)", to: "Shin-Osaka", line: "Metrô Midosuji (direto)", duration: "12 min", yen: 240, pay: "suica" },
       { time: "14:15", from: "Shin-Osaka", to: "Tóquio", line: "🚄 Shinkansen NOZOMI 256 · carro 13, assentos 8D e 8E (lado do Fuji)", duration: "2h30", yen: 14320, pay: "pago",
         note: "Comprado em 16/11 no smartEX: ¥28.640 os dois. Assentos trocados em 21/11 para o lado do Monte Fuji: carro 13, 8D e 8E. Pode trocar de horário de graça. Embarque com QR Ticket (smartEX → My Trips)." },
-      { time: "~17:00", from: "Estação de Tóquio (saída Yaesu)", to: "Narita Terminal 2", line: "Ônibus TYO-NRT", duration: "~1h10", yen: 1500, pay: "suica", note: "Sem reserva: paga no guichê ou no ônibus. Desçam no Terminal 2 (a cápsula fica no subsolo)." },
+      { time: "~17:00", from: "Estação de Tóquio (Yaesu South Exit, plataformas 7/8)", to: "Narita Terminal 2", line: "Ônibus TYO-NRT, a cada 10 min (para em T3, T2, T1)", duration: "~65 min", yen: 1500, pay: "suica", note: "Suica dentro do ônibus, ou bilhete no guichê JR Highway Bus. Sem reserva." },
     ],
   },
   {

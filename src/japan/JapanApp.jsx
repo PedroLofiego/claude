@@ -5,7 +5,7 @@ import {
   ListChecks, Map as MapIcon, PackageCheck, Plane, Plus, Scale, Search,
   ShoppingCart, SlidersHorizontal, Train, Users, Wallet, X,
 } from "lucide-react";
-import { KyotoTrips, RouteView, TicketsView } from "./RouteView.jsx";
+import { KyotoTrips, RouteView, TicketsView, todayDayN } from "./RouteView.jsx";
 import TrainsView from "./TrainsView.jsx";
 import TaxFreeView from "./TaxFreeView.jsx";
 import { KLOOK_ITEMS } from "./klookData.js";
@@ -14,7 +14,7 @@ import { JAPAN_POIS, POI_CATEGORIES } from "./japanData.js";
 import { ACT_CATEGORIES, ACTIVITIES, DAY_TRIPS, EFFORT } from "./activities.js";
 import { AGENCY_PACKAGES, COVERAGE, coverageCount } from "./agencyPackages.js";
 import {
-  BUDGET_CAP, BUDGET_LINES, CHECKLIST, JPY_PER_BRL, CITY_BLOCKS, CONFLICTS,
+  BUDGET_CAP, BUDGET_LINES, CHECKLIST, JPY_PER_BRL, CITY_BLOCKS, CONFLICTS, EMERGENCY, TRIP_RULES,
   LOGISTICS, LOGISTICS_NOTES, OPEN_DECISIONS, PACE,
   PERSON_PROFILES, PRACTICAL, PREFERENCES, SETTLED, STAYS,
   TRIP,
@@ -101,6 +101,16 @@ function daysUntil(iso) {
   const ms = new Date(iso + "T00:00:00").getTime() - Date.now();
   return Math.max(0, Math.ceil(ms / 86400000));
 }
+
+// Texto do topo: antes da viagem conta os dias; durante, mostra o dia; depois, boa volta.
+function tripLabel(daysLeft) {
+  const n = todayDayN();
+  if (n) return `Dia ${n} de ${ROUTE_DAYS.length}`;
+  if (daysLeft > 0) return `faltam ${daysLeft} ${daysLeft === 1 ? "dia" : "dias"}`;
+  return new Date() < new Date("2026-12-09T00:00:00") ? "embarque hoje!" : "boa volta!";
+}
+
+const OFFLINE_PDF = `${import.meta.env.BASE_URL}export/Roteiro-Japao.pdf`;
 
 // "Asakusa (Senso-ji, Nakamise)" → "Asakusa"
 
@@ -309,7 +319,7 @@ function TopBar({ route, go, badges, daysLeft, onHelp }) {
           <span className="grid h-9 w-9 flex-none place-items-center rounded-xl bg-rose-500/20 text-lg" aria-hidden>⛩️</span>
           <span className="min-w-0">
             <span className="block truncate text-sm font-extrabold text-white">Japão 2026</span>
-            <span className="block truncate text-xs text-slate-400">Pedro &amp; Gio · faltam {daysLeft} dias</span>
+            <span className="block truncate text-xs text-slate-400">Pedro &amp; Gio · {tripLabel(daysLeft)}</span>
           </span>
         </button>
 
@@ -618,10 +628,12 @@ function Home({ daysLeft, extrasCount, todo, go, chosenActs, chosenPois }) {
             <span className="gradient-text">Japão</span> 2026
           </h1>
           <p className="mt-2 text-base text-slate-200">
-            09 a 22 de dezembro · 14 dias · <strong className="text-white">faltam {daysLeft} dias</strong>
+            09 a 22 de dezembro · 14 dias · <strong className="text-white">{tripLabel(daysLeft)}</strong>
           </p>
         </div>
       </header>
+
+      <TodayCard go={go} />
 
       <div>
         <h2 className="mb-2.5 text-sm font-semibold uppercase tracking-wider text-slate-400">O que vocês querem fazer?</h2>
@@ -1175,9 +1187,53 @@ function Transport() {
   );
 }
 
+function EmergencyBox() {
+  return (
+    <Box title="🆘 Emergência e contatos" sub="Funciona sem internet se a página já estiver aberta. Também no PDF offline.">
+      <ul className="space-y-1.5 text-sm">
+        {EMERGENCY.map((e) => (
+          <li key={e.label} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-lg bg-white/[0.04] px-3 py-1.5">
+            <span className="text-slate-300">{e.label}</span>
+            {e.tel ? <a href={`tel:${e.tel}`} className="font-bold text-sky-300 tabular-nums">{e.value}</a> : <span className="font-semibold text-white">{e.value}</span>}
+          </li>
+        ))}
+      </ul>
+    </Box>
+  );
+}
+
+function TodayCard({ go }) {
+  const n = todayDayN();
+  const d = n && ROUTE_DAYS.find((x) => x.n === n);
+  return (
+    <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+      {d && (
+        <section className="card border border-rose-400/30 p-4">
+          <div className="text-xs font-bold uppercase tracking-wider text-rose-200">Hoje · Dia {d.n} · {d.date}</div>
+          <h2 className="mt-1 text-lg font-extrabold text-white">{d.title}</h2>
+          <ul className="mt-2 space-y-1 text-sm text-slate-200">
+            {d.slots.slice(0, 6).map((s, i) => <li key={i}><b className="tabular-nums text-white">{s.time}</b> · {s.what.split(/[.:—]/)[0].slice(0, 90)}</li>)}
+          </ul>
+          <button type="button" onClick={() => go("roteiro", "rota")} className="mt-3 w-full rounded-xl bg-rose-500 px-3 py-2.5 text-sm font-bold text-white">Abrir o dia completo, com mapas e trens</button>
+        </section>
+      )}
+      <section className="card p-4">
+        <h2 className="text-base font-bold text-white">📴 Sem internet?</h2>
+        <p className="mt-1 text-sm text-slate-300">Baixem o roteiro completo em PDF (dia a dia, trens, hotéis e emergência) e salvem no app Arquivos ou Livros. Os ingressos estão no arquivo <b>Ingressos-Japao.pdf</b>, do e-mail.</p>
+        <a href={OFFLINE_PDF} download className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-3 py-2.5 text-sm font-bold text-white"><FileDown size={16} /> Baixar roteiro offline (PDF)</a>
+        <ul className="mt-3 space-y-1 text-xs text-slate-400">
+          {TRIP_RULES.map((r) => <li key={r}>• {r}</li>)}
+        </ul>
+      </section>
+      <EmergencyBox />
+    </div>
+  );
+}
+
 function Tips() {
   return (
     <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+      <EmergencyBox />
       {PRACTICAL.map((p) => (
         <Box key={p.id} title={`${p.emoji} ${p.title}`}>
           <p className="text-sm leading-relaxed text-slate-300">{p.body}</p>
