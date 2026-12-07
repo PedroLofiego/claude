@@ -31,8 +31,8 @@ export const TRIP = {
 
 // Voos KLM (horários locais de cada aeroporto; utc = horário em UTC para o calendário).
 export const FLIGHTS = [
-  { n: "KL2331", from: "Salvador (SSA)", to: "Paris (CDG)", local: "Seg 07/12 18:35 → Ter 08/12 08:15", utc: ["2026-12-07T21:35Z", "2026-12-08T07:15Z"], note: "Operado pela Air France · Boeing 787-9" },
-  { n: "KL2008", from: "Paris (CDG)", to: "Amsterdã (AMS)", local: "Ter 08/12 11:40 → 13:10", utc: ["2026-12-08T10:40Z", "2026-12-08T12:10Z"], note: "Operado pela Air France · conexão de 3h25 em Paris" },
+  { n: "AF563 (KL2331)", from: "Salvador (SSA)", to: "Paris (CDG)", local: "Seg 07/12 20:55 → Ter 08/12 10:35", utc: ["2026-12-07T23:55Z", "2026-12-08T09:35Z"], note: "⚠️ HORÁRIO ALTERADO pela companhia em 07/12 (era 18:35 → 08:15). Operado pela Air France · Boeing 787-9" },
+  { n: "KL2008", from: "Paris (CDG)", to: "Amsterdã (AMS)", local: "Ter 08/12 11:40 → 13:10", utc: ["2026-12-08T10:40Z", "2026-12-08T12:10Z"], note: "Operado pela Air France · ⚠️ conexão agora de só 1h05 em Paris (era 3h25): no desembarque sigam as placas Correspondances/Connecting flights, passem a imigração da Europa ali e não parem. Se perderem, a KLM remarca sem custo (mesma reserva)" },
   { n: "KL0861", from: "Amsterdã (AMS)", to: "Tóquio Narita (NRT)", local: "Ter 08/12 14:15 → Qua 09/12 11:45 (Japão)", utc: ["2026-12-08T13:15Z", "2026-12-09T02:45Z"], note: "KLM · Boeing 777-200 · conexão de 1h05 em Amsterdã" },
   { n: "KL0862", from: "Tóquio Narita (NRT)", to: "Amsterdã (AMS)", local: "Ter 22/12 13:35 (Japão) → 19:40", utc: ["2026-12-22T04:35Z", "2026-12-22T18:40Z"], note: "KLM · Boeing 777-200 · sai do TERMINAL 1 (a cápsula fica no Terminal 2: ônibus grátis entre terminais, ~10 min)" },
   { n: "KL1403", from: "Amsterdã (AMS)", to: "Paris (CDG)", local: "Qua 23/12 07:25 → 08:50", utc: ["2026-12-23T06:25Z", "2026-12-23T07:50Z"], note: "KLM · conexão de 11h45 em Amsterdã" },
@@ -585,6 +585,7 @@ export const TRIP_RULES = [
 
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
+  { id: "c-voo-atraso", label: "VOO DE IDA ATRASOU (07/12): sai de Salvador às 20:55 e chega em Paris 10:35 — a conexão para Amsterdã (11:40) ficou com 1h05. Conferir no app KLM se os voos seguintes continuam confirmados; em Paris, seguir direto as placas Correspondances" },
   { id: "c-vjw", label: "HOJE: preencher o Visit Japan Web (imigração e alfândega) e salvar o QR de cada um no celular — agiliza a chegada em Narita" },
   { id: "c-usj-imprimir", label: "Imprimir os 2 ingressos de entrada da Universal (Studio Pass) antes da viagem: o ingresso pede impressão e não aceita foto nem print" },
   { id: "c-bic", label: "Pegar um cupom novo da Bic Camera na Klook (grátis): o guardado venceu em 31/10" },
