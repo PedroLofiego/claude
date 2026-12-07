@@ -15,7 +15,7 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-1@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
@@ -45,7 +45,7 @@ DESCRIPTION:11:45 — Pouso em Narita (Terminal 1). Na imigração e na al
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-2@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -54,30 +54,36 @@ DESCRIPTION:09:30 — Templo Senso-ji e a rua Nakamise cedo\, antes da mul
  tidão.\n11:00 — Kappabashi\, a rua das lojas de cozinha (facas\, prato
  s\, comida de plástico) — 10 min a pé. 🛍️ Se quiserem faca japon
  esa de presente\, é aqui que compra: preço honesto e gravam o nome na l
- âmina.\n12:15 — Almoço em Asakusa (tempurá ou lámen).\n13:30 — Mu
- seu Samurai & Ninja com experiência (~1h). ⚠️ NÃO COMPRADO (ficou n
- o carrinho da Klook): comprem no app da Klook antes\, ou perguntem na bil
- heteria.\n15:00 — Beira do rio Sumida e ponte Azuma — a melhor vista 
- do Skytree de graça. Café e pausa.\n16:45 — Metrô Ginza até Suehiro
- cho (10 min).\n17:00 — Akihabara: fliperamas (GiGO\, Taito Station)\, l
- ojas de games retrô (Super Potato)\, Yodobashi e Bic Camera. 🛍️ Ele
- trônico aqui é para PESQUISAR: tirem foto das etiquetas do que interess
- ar e comprem no dia 20/12 em Osaka (mesmo preço\, sem carregar). Só com
- prem na hora raridades de game/anime. Evitem as lojinhas de rua com placa
-  “Duty Free” e vendedor chamando na porta.\n19:30 — ⭐ Lista da Gi
- o: Torikizoku\, izakaya de espetinho com tudo a ¥370\, em Kanda — a 10
-  min do hotel. Sem reserva\; se tiver fila\, os izakayas debaixo dos tril
- hos ficam ao lado. Volta: JR Kanda → Bakurocho/Shin-Nihombashi ou a pé
-  (~15 min).\n\nRota do dia no Google Maps: https://www.google.com/maps/di
- r/Comfort%20Hotel%20Tokyo%20Higashi%20Nihombashi/Senso-ji/Kappabashi%20Do
- ugu%20Street/Samurai%20Ninja%20Museum%20Tokyo%20Asakusa/Sumida%20Park/Aki
- habara%20Electric%20Town/Torikizoku%20Kanda/Comfort%20Hotel%20Tokyo%20Hig
- ashi%20Nihombashi/\n\nDorme em: Comfort Hotel Higashi Nihombashi\n\nRotei
- ro completo: https://pedrolofiego.github.io/claude/#/japao/roteiro/rota
+ âmina.\n12:15 — Almoço em Asakusa (tempurá ou lámen).\n13:30 — OP
+ CIONAL — Museu Samurai & Ninja com experiência (~1h): espada e estrela
+  ninja com guia. Se quiserem\, comprem na bilheteria (~¥3.000 por pessoa
+ \; entrada sem reserva costuma ter vaga\, mas pode lotar).\n13:30 — 
+ 🆓 PLANO B\, se não forem ao museu: mirante grátis no 8º andar do Ce
+ ntro de Turismo de Asakusa\, em frente ao portão Kaminarimon (vista do S
+ enso-ji e da Skytree\; 9:00–22:00\, segundo guias). Depois\, a rua Denb
+ o-in-dori (lojinhas em estilo antigo) e a Hoppy Street (petiscos).\n15:00
+  — Beira do rio Sumida e ponte Azuma — a melhor vista do Skytree de g
+ raça. Café e pausa.\n16:45 — Metrô Ginza até Suehirocho (10 min).\n
+ 17:00 — Akihabara: fliperamas (GiGO\, Taito Station)\, lojas de games r
+ etrô (Super Potato)\, Yodobashi e Bic Camera. 🛍️ Eletrônico aqui 
+ é para PESQUISAR: tirem foto das etiquetas do que interessar e comprem n
+ o dia 20/12 em Osaka (mesmo preço\, sem carregar). Só comprem na hora r
+ aridades de game/anime. Evitem as lojinhas de rua com placa “Duty Free
+ ” e vendedor chamando na porta.\n19:30 — ⭐ Lista da Gio: Torikizoku
+ \, izakaya de espetinho com tudo a ¥370\, em Kanda — a 10 min do hotel
+ . Sem reserva\; se tiver fila\, os izakayas debaixo dos trilhos ficam ao 
+ lado. Volta: JR Kanda → Bakurocho/Shin-Nihombashi ou a pé (~15 min).\n
+ \nRota do dia no Google Maps: https://www.google.com/maps/dir/Comfort%20H
+ otel%20Tokyo%20Higashi%20Nihombashi/Senso-ji/Kappabashi%20Dougu%20Street/
+ Samurai%20Ninja%20Museum%20Tokyo%20Asakusa/Asakusa%20Culture%20Tourist%20
+ Information%20Center/Sumida%20Park/Akihabara%20Electric%20Town/Torikizoku
+ %20Kanda/Comfort%20Hotel%20Tokyo%20Higashi%20Nihombashi/\n\nDorme em: Com
+ fort Hotel Higashi Nihombashi\n\nRoteiro completo: https://pedrolofiego.g
+ ithub.io/claude/#/japao/roteiro/rota
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-samurai-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261210T133000
 DTEND;TZID=Asia/Tokyo:20261210T143000
@@ -86,11 +92,12 @@ LOCATION:Samurai Ninja Museum Tokyo Asakusa
 GEO:35.7105;139.7949
 URL:https://www.klook.com/pt-BR/activity/133891-samurai-ninja-museum-tokyo
  -with-samurai-and-ninja-experience/
-DESCRIPTION:⚠️ Falta pagar · 2 pessoas\n\nNa entrada: Falta pagar no 
- carrinho da Klook — depois de pagar\, o voucher aparece aqui.\n\nMapa: 
- https://www.google.com/maps/search/?api=1&query=Samurai%20Ninja%20Museum%
- 20Tokyo%20Asakusa\nKlook: https://www.klook.com/pt-BR/activity/133891-sam
- urai-ninja-museum-tokyo-with-samurai-and-ninja-experience/
+DESCRIPTION:⏳ Venda ainda não abriu · 2 pessoas\n\nNa entrada: Opciona
+ l: decidir no dia. Se forem\, comprem na bilheteria (~¥3.000 por pessoa)
+ . Plano B no roteiro: mirante grátis do Centro de Turismo de Asakusa.\n\
+ nMapa: https://www.google.com/maps/search/?api=1&query=Samurai%20Ninja%20
+ Museum%20Tokyo%20Asakusa\nKlook: https://www.klook.com/pt-BR/activity/133
+ 891-samurai-ninja-museum-tokyo-with-samurai-and-ninja-experience/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Museu Samurai & Ninja com experiência
@@ -98,7 +105,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-3@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
@@ -133,7 +140,7 @@ DESCRIPTION:10:00 — Santuário Meiji Jingu — floresta no meio da cidad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-4@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -187,7 +194,7 @@ DESCRIPTION:08:00 — Mercado de Tsukiji (a feira famosa): volta rápida e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-5@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -223,7 +230,7 @@ DESCRIPTION:Manhã — Manhã devagar (a Gio rende mais à tarde). 🧳 An
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-yomiuriland@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261213T170000
 DTEND;TZID=Asia/Tokyo:20261213T200000
@@ -248,7 +255,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-6@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -277,7 +284,7 @@ DESCRIPTION:10:12 — ✅ Trem-bala NOZOMI 23 Tóquio 10:12 → Kyoto 12:2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-7@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -313,7 +320,7 @@ DESCRIPTION:08:10 — Ônibus ou táxi até a Estação de Kyoto (~20 min)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-8@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -341,7 +348,7 @@ DESCRIPTION:07:00 — Fushimi Inari vazio. Pedro sobe a montanha inteira (
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-teamlab-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261216T110000
 DTEND;TZID=Asia/Tokyo:20261216T123000
@@ -361,7 +368,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-9@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
@@ -410,7 +417,7 @@ DESCRIPTION:07:30 — Check-out e deixar as mochilas na recepção do MYST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-osaka-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T180000
 DTEND;TZID=Asia/Tokyo:20261217T190000
@@ -430,7 +437,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-10@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -464,7 +471,7 @@ DESCRIPTION:09:30 — JR Special Rapid Osaka → Sannomiya (~22 min) e met
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-kobe-ropeway@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T103000
 DTEND;TZID=Asia/Tokyo:20261218T123000
@@ -485,7 +492,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-kobe-illuminage@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261218T173000
 DTEND;TZID=Asia/Tokyo:20261218T190000
@@ -505,7 +512,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-11@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -528,7 +535,7 @@ DESCRIPTION:07:45 — Metrô Chuo até Bentencho\, JR Loop até Nishikujo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-usj@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261219T083000
 DTEND;TZID=Asia/Tokyo:20261219T183000
@@ -554,7 +561,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-12@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -603,7 +610,7 @@ DESCRIPTION:09:30 — 🧳 Se a mala grande passar de 160 cm: antes de sai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dotonbori-boat@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261220T193000
 DTEND;TZID=Asia/Tokyo:20261220T195000
@@ -625,7 +632,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-13@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
@@ -653,7 +660,7 @@ DESCRIPTION:09:00 — Check-out e deixar as malas de bordo no hotel. 🧳
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-harukas@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T103000
@@ -674,7 +681,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-tsutenkaku@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T110000
 DTEND;TZID=Asia/Tokyo:20261221T120000
@@ -695,7 +702,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-dia-14@pedrolofiego.github.io
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -714,7 +721,7 @@ DESCRIPTION:10:00 — Check-out da cápsula (Terminal 2) e ônibus grátis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL2331@pedrolofiego.github.io
 DTSTART:20261207T213500Z
 DTEND:20261208T071500Z
@@ -730,7 +737,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL2008@pedrolofiego.github.io
 DTSTART:20261208T104000Z
 DTEND:20261208T121000Z
@@ -746,7 +753,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL0861@pedrolofiego.github.io
 DTSTART:20261208T131500Z
 DTEND:20261209T024500Z
@@ -763,7 +770,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL0862@pedrolofiego.github.io
 DTSTART:20261222T043500Z
 DTEND:20261222T184000Z
@@ -780,7 +787,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL1403@pedrolofiego.github.io
 DTSTART:20261223T062500Z
 DTEND:20261223T075000Z
@@ -796,7 +803,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-voo-KL2374@pedrolofiego.github.io
 DTSTART:20261223T091500Z
 DTEND:20261223T193000Z
@@ -812,7 +819,7 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-in-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261209T150000
 DTEND;TZID=Asia/Tokyo:20261209T153000
@@ -829,7 +836,7 @@ DESCRIPTION:Endereço: 1-10-11 Nihombashi Bakurocho\, Chuo-ku\, Tokyo 103-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-out-comfort-tokyo@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T093000
 DTEND;TZID=Asia/Tokyo:20261214T100000
@@ -850,7 +857,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-in-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T140000
 DTEND;TZID=Asia/Tokyo:20261214T143000
@@ -868,7 +875,7 @@ DESCRIPTION:Endereço: 52 Kasaboko-cho\, Shijo-dori Aburanokoji Higashiiru
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-out-mystays-kyoto@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T103000
 DTEND;TZID=Asia/Tokyo:20261217T110000
@@ -889,7 +896,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-in-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T150000
 DTEND;TZID=Asia/Tokyo:20261217T153000
@@ -905,7 +912,7 @@ DESCRIPTION:Endereço: 3-2-6 Azuchimachi\, Chuo-ku\, Osaka\nTelefone: +81
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-out-travelodge-osaka@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T093000
 DTEND;TZID=Asia/Tokyo:20261221T100000
@@ -924,7 +931,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-in-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T140000
 DTEND;TZID=Asia/Tokyo:20261221T143000
@@ -945,7 +952,7 @@ DESCRIPTION:Endereço: Narita International Airport Terminal 2 (B1)\, 1-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-hotel-out-9h-narita@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261222T093000
 DTEND;TZID=Asia/Tokyo:20261222T100000
@@ -969,7 +976,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-trem-tq-ky@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261214T101200
 DTEND;TZID=Asia/Tokyo:20261214T122300
@@ -987,7 +994,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-trem-aoniyoshi@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261215T155500
 DTEND;TZID=Asia/Tokyo:20261215T163100
@@ -1006,7 +1013,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-trem-ky-os@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261217T121200
 DTEND;TZID=Asia/Tokyo:20261217T125200
@@ -1024,7 +1031,7 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T123150Z
+DTSTAMP:20261207T123415Z
 UID:voaja-japao-trem-os-nrt@pedrolofiego.github.io
 DTSTART;TZID=Asia/Tokyo:20261221T141500
 DTEND;TZID=Asia/Tokyo:20261221T181500

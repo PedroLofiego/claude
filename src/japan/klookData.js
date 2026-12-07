@@ -54,8 +54,8 @@ export const KLOOK_ITEMS = [
   // ================= 2ª RODADA (29/10) — novas opções, todas no carrinho com 2 ingressos =================
   // ---------------- TÓQUIO ----------------
   {
-    id: "samurai-tokyo", city: "toquio", status: "carrinho",
-    howTo: "Falta pagar no carrinho da Klook — depois de pagar, o voucher aparece aqui.",
+    id: "samurai-tokyo", city: "toquio", status: "opcional",
+    howTo: "Opcional: decidir no dia. Se forem, comprem na bilheteria (~¥3.000 por pessoa). Plano B no roteiro: mirante grátis do Centro de Turismo de Asakusa.",
     day: "Qui 10/12", dateISO: "2026-12-10", time: "13:30", duration: "~1h",
     name: "Museu Samurai & Ninja com experiência",
     pkg: "Ingresso + aula de espada e arremesso de shuriken",
@@ -251,4 +251,5 @@ export const KLOOK_STATUS = {
   carrinho: { label: "No carrinho · falta pagar", cls: "bg-amber-500/15 text-amber-200 border-amber-400/30" },
   alternativa: { label: "No carrinho · escolher entre dois", cls: "bg-amber-500/15 text-amber-200 border-amber-400/30" },
   "sem-venda": { label: "Venda ainda não abriu", cls: "bg-slate-500/20 text-slate-200 border-slate-400/30" },
+  opcional: { label: "Opcional · bilheteria", cls: "bg-sky-500/15 text-sky-100 border-sky-400/30" },
 };

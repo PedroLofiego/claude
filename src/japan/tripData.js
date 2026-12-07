@@ -515,7 +515,7 @@ export const OPEN_DECISIONS = [
 // ===== 10. ITENS PRÁTICOS =====
 export const PRACTICAL = [
   { id: "p-esim", emoji: "📶", title: "Conectividade", body: "Decidir entre eSIM (Ubigi, Airalo, Sakura Mobile) ou aluguel de Wi-Fi portátil no aeroporto. Sem isso, Google Maps e tradução ficam limitados." },
-  { id: "p-seguro", emoji: "🛡️", title: "Seguro viagem", body: "Atendimento médico no Japão não é gratuito para turista. Vale contratar antes de embarcar." },
+  { id: "p-seguro", emoji: "🛡️", title: "Seguro viagem", body: "✅ Contratado. Atendimento médico no Japão não é gratuito para turista: levem a apólice e o telefone da seguradora no celular." },
   { id: "p-dinheiro", emoji: "💴", title: "Dinheiro em espécie", body: "O Japão ainda é mais dependente de dinheiro do que parece — templos, lojas pequenas e alguns restaurantes não aceitam cartão. Caixas de 7-Eleven e dos Correios (Japan Post) aceitam cartão internacional de forma confiável." },
   { id: "p-ic", emoji: "📱", title: "Cartão IC no celular", body: "Dá para colocar Suica ou ICOCA na carteira digital (Apple Pay ou app no Android), evitando fila de recarga. O mesmo cartão funciona em Tóquio e no Kansai." },
   { id: "p-clima", emoji: "🧥", title: "Clima e mala", body: "Dezembro em Tóquio e no Kansai costuma ter máximas de 8–13°C e mínimas de 0–5°C. Arima, por estar mais alto, é mais frio. Roupa em camadas, casaco bom, e conferir previsão perto da data." },
@@ -582,7 +582,6 @@ export const TRIP_RULES = [
 // ===== 12. CHECKLIST =====
 export const CHECKLIST = [
   { id: "c-vjw", label: "HOJE: preencher o Visit Japan Web (imigração e alfândega) e salvar o QR de cada um no celular — agiliza a chegada em Narita" },
-  { id: "c-klook-resto2", label: "Museu Samurai (10/12): não pago — comprar no app da Klook ou na bilheteria. (A aula de matcha foi cancelada.)" },
   { id: "c-usj-imprimir", label: "Imprimir os 2 ingressos de entrada da Universal (Studio Pass) antes da viagem: o ingresso pede impressão e não aceita foto nem print" },
   { id: "c-bic", label: "Pegar um cupom novo da Bic Camera na Klook (grátis): o guardado venceu em 31/10" },
   { id: "c-yomiuri-tatuagem", label: "Confirmar com o Yomiuriland a regra de tatuagem (13/12): o ingresso diz que não entra; a regra conhecida é a da piscina" },
@@ -592,7 +591,6 @@ export const CHECKLIST = [
   { id: "c-privace", label: "Reservar o assento PRiVACE da Hankyu Kyoto → Osaka (17/12) — abre 14 dias antes, em 03/12" },
   { id: "c-aoniyoshi-celular", label: "Antes de 15/12: testar no celular a abertura do bilhete do Aoniyoshi (site da Kintetsu → Review, com data, número da reserva e e-mail). Print não vale" },
   { id: "c-esim", label: "Configurar eSIM ou reservar Wi-Fi portátil" },
-  { id: "c-seguro", label: "Contratar seguro viagem" },
   { id: "c-mala-medir", label: "Medir a mala grande com rodinhas e alça (KLM: 158 cm; trem-bala: 160 cm) e ver a taxa da KLM em My Trip se passar" },
   { id: "c-mala-travelodge", label: "Perguntar ao Travelodge Honmachi se recebe a mala enviada antes do check-in de 17/12" },
   { id: "c-suica", label: "Suica: o Pedro já tem; a Gio precisa do dela (no iPhone, na Carteira, ou Welcome Suica no aeroporto). Deixar ~¥3.000 de saldo em cada" },
