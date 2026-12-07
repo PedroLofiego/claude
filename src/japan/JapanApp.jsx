@@ -112,6 +112,28 @@ function tripLabel(daysLeft) {
 
 const OFFLINE_PDF = `${import.meta.env.BASE_URL}export/Roteiro-Japao.pdf`;
 
+// iPhone no Safari (ainda não instalado na tela inicial)
+const IS_IOS = typeof navigator !== "undefined" && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+const IS_STANDALONE = typeof window !== "undefined" && (window.navigator.standalone || window.matchMedia?.("(display-mode: standalone)").matches);
+
+function InstallHint() {
+  const [hide, setHide] = useState(() => localStorage.getItem("voaja:japan:installhint") === "1");
+  if (!IS_IOS || IS_STANDALONE || hide) return null;
+  return (
+    <section className="card border border-sky-400/30 p-4">
+      <h2 className="text-base font-bold text-white">📲 Coloque o site como app no iPhone</h2>
+      <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-slate-200">
+        <li>No Safari, toque em <b>Compartilhar</b> (o quadrado com a seta para cima).</li>
+        <li>Role e toque em <b>Adicionar à Tela de Início</b> → <b>Adicionar</b>.</li>
+        <li>Abram sempre pelo ícone ✈️ <b>Japão</b>: abre em tela cheia e funciona sem internet.</li>
+      </ol>
+      <p className="mt-2 text-xs text-slate-400">O que vocês marcarem no app fica salvo no app (separado do Safari).</p>
+      <button type="button" onClick={() => { localStorage.setItem("voaja:japan:installhint", "1"); setHide(true); }}
+        className="mt-3 rounded-lg px-3 py-2 text-xs font-semibold text-slate-300 ring-1 ring-white/15">Já fiz, esconder</button>
+    </section>
+  );
+}
+
 // "Asakusa (Senso-ji, Nakamise)" → "Asakusa"
 
 export default function JapanApp() {
@@ -266,7 +288,7 @@ export default function JapanApp() {
   const badges = { organizar: todo };
 
   return (
-    <div className="min-h-full pb-28 lg:pb-10">
+    <div className="app-shell min-h-full lg:pb-10">
       <TopBar route={route} go={go} badges={badges} daysLeft={daysLeft} onHelp={() => setHelpOpen(true)} />
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -313,7 +335,8 @@ export default function JapanApp() {
 // ==================== ESTRUTURA ====================
 function TopBar({ route, go, badges, daysLeft, onHelp }) {
   return (
-    <header className="no-print sticky top-0 z-[1100] border-b border-white/10 bg-[#070a1a]/85 backdrop-blur-lg">
+    <header className="no-print sticky top-0 z-[1100] border-b border-white/10 bg-[#070a1a]/85 backdrop-blur-lg"
+      style={{ paddingTop: "env(safe-area-inset-top)" }}>
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5 sm:px-6">
         <button type="button" onClick={() => go("inicio")} className="flex min-w-0 items-center gap-2 text-left">
           <span className="grid h-9 w-9 flex-none place-items-center rounded-xl bg-rose-500/20 text-lg" aria-hidden>⛩️</span>
@@ -354,7 +377,7 @@ function BottomNav({ route, go, badges }) {
     <nav aria-label="Seções"
       className="no-print fixed inset-x-0 bottom-0 z-[1200] border-t border-white/10 bg-[#070a1a]/95 backdrop-blur-lg lg:hidden"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
-      <div className="mx-auto grid max-w-lg grid-cols-5">
+      <div className="mx-auto grid max-w-lg grid-cols-4">
         {SECTIONS.map((s) => {
           const Icon = s.icon;
           const on = route.section === s.id;
@@ -633,6 +656,7 @@ function Home({ daysLeft, extrasCount, todo, go, chosenActs, chosenPois }) {
         </div>
       </header>
 
+      <InstallHint />
       <TodayCard go={go} />
 
       <div>

@@ -80,6 +80,8 @@ const L = [
   "X-WR-CALNAME:Japão · Pedro & Gio", "X-WR-TIMEZONE:Asia/Tokyo",
   "BEGIN:VTIMEZONE", "TZID:Asia/Tokyo", "BEGIN:STANDARD", "DTSTART:19700101T000000", "TZOFFSETFROM:+0900", "TZOFFSETTO:+0900", "TZNAME:JST", "END:STANDARD", "END:VTIMEZONE",
 ];
+// Alerta do iPhone: trigger relativo ao início ("-PT90M" = 1h30 antes; "PT7H30M" = 7:30 num evento de dia inteiro).
+const alarm = (text, trigger) => ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(text)}`, `TRIGGER:${trigger}`, "END:VALARM"];
 const ev = (fields) => {
   L.push("BEGIN:VEVENT", `DTSTAMP:${stamp}`, ...fields, "END:VEVENT");
 };
@@ -95,6 +97,9 @@ for (const d of ROUTE_DAYS) {
     `SUMMARY:${esc(`🇯🇵 Dia ${d.n} · ${d.title}`)}`,
     `DESCRIPTION:${esc([plan, routeUrl && `\nRota do dia no Google Maps: ${routeUrl}`, d.sleep && `\nDorme em: ${d.sleep}`, d.tip && `\nDica: ${d.tip}`, `\nRoteiro completo: ${SITE}/#/japao/roteiro/rota`].filter(Boolean).join("\n"))}`,
     "TRANSP:TRANSPARENT",
+    // Véspera às 21:00 (preparar mochila/ingressos) e no dia às 7:30 (resumo da manhã).
+    ...alarm(`Amanhã · Dia ${d.n}: ${d.title}`, "-PT3H"),
+    ...alarm(`Hoje · Dia ${d.n}: ${d.title}`, "PT7H30M"),
   ]);
 
   // Um evento com horário para cada ingresso do dia.
@@ -123,7 +128,9 @@ for (const d of ROUTE_DAYS) {
       i.lat ? `GEO:${i.lat};${i.lng}` : null,
       `URL:${i.url}`,
       `DESCRIPTION:${esc(desc)}`,
-      "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(i.name)}`, "TRIGGER:-PT60M", "END:VALARM",
+      // 1h30 antes = hora de sair; 30 min antes = já perto da entrada.
+      ...alarm(`Em 1h30: ${i.name} — hora de ir`, "-PT90M"),
+      ...alarm(`Em 30 min: ${i.name}`, "-PT30M"),
     ].filter(Boolean));
   }
 }
@@ -136,7 +143,8 @@ for (const f of FLIGHTS) {
     `SUMMARY:${esc(`✈️ ${f.n} ${f.from} → ${f.to}`)}`,
     `LOCATION:${esc(f.from)}`,
     `DESCRIPTION:${esc([`${f.local} (horário local)`, f.note, `KLM · Pedro e Giovanna · ${S ? `código da reserva ${S.KLM_BOOKING}` : "código da reserva no app KLM"}`, "Check-in online abre 30h antes no app KLM."].join("\n"))}`,
-    "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(`Voo ${f.n}`)}`, "TRIGGER:-PT3H", "END:VALARM",
+    ...alarm(`Voo ${f.n} amanhã: fazer o check-in no app KLM`, "-PT24H"),
+    ...alarm(`Voo ${f.n} em 3h`, "-PT3H"),
   ]);
 }
 
@@ -175,7 +183,7 @@ for (const h of STAYS) {
     `SUMMARY:${esc(`🧳 Check-out até ${h.checkOutISO.slice(11)} · ${h.name}`)}`,
     `LOCATION:${esc(`${h.name}, ${h.address}`)}`,
     `DESCRIPTION:${esc(info)}`,
-    "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc("Check-out")}`, "TRIGGER:-PT60M", "END:VALARM",
+    ...alarm(`Check-out em 1h · ${h.name}`, "-PT60M"),
   ]);
 }
 
@@ -189,7 +197,8 @@ for (const t of TRAIN_EVENTS) {
     `SUMMARY:${esc(t.title)}`,
     `LOCATION:${esc(t.where)}`,
     `DESCRIPTION:${esc(`${t.desc}${ref ? `\nsmartEX: ${ref}` : ""}${kRef ? `\nKintetsu: ${kRef}` : ""}\n\nOpções, preços e links: ${SITE}/#/japao/organizar/transporte`)}`,
-    "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(t.title)}`, "TRIGGER:-PT60M", "END:VALARM",
+    ...alarm(`Em 2h: ${t.title} — arrumar as malas`, "-PT2H"),
+    ...alarm(`Em 45 min: ${t.title} — ir para a plataforma`, "-PT45M"),
   ]);
 }
 

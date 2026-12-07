@@ -225,6 +225,12 @@ function ExportCard() {
         os <b>4 trens</b> entre cidades, <b>cada ingresso</b> no horário (com o que mostrar “na entrada”) e o <b>plano de cada dia</b> com a rota no Google Maps.
         Cada evento tem endereço e aviso antes.
       </p>
+      <ul className="mt-2 space-y-0.5 rounded-xl bg-white/[0.04] px-3 py-2 text-xs text-slate-300">
+        <li>🔔 <b>Véspera, 21:00</b>: o que vem amanhã · <b>7:30</b>: o plano de hoje</li>
+        <li>🎟️ Ingressos: <b>1h30 antes</b> (hora de sair) e <b>30 min antes</b></li>
+        <li>🚄 Trens: <b>2h antes</b> (malas) e <b>45 min antes</b> (plataforma) · ✈️ Voos: <b>24h</b> (check-in) e <b>3h</b> antes</li>
+        <li>🧳 Check-out: <b>1h antes</b>. Já importaram antes? Apaguem os eventos antigos e importem de novo para ganhar os alertas novos.</li>
+      </ul>
       <details className="mt-3 text-sm text-slate-300">
         <summary className="cursor-pointer font-semibold text-sky-200">Como colocar no iPhone (passo a passo)</summary>
         <div className="mt-2 space-y-3 leading-relaxed">
